@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Contact — VI-SAGE | Hong Kong</title>
+  <meta name="description" content="Get in touch with Justin Chung & Venesse at VI-SAGE via WhatsApp, email, or phone." />
+  <meta name="theme-color" content="#F7F5F0" id="meta-theme-color" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141916'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23D0B68A' stroke-width='2' stroke-opacity='0.8'/%3E%3Cpath d='M11 32 Q32 16 53 32 Q32 48 11 32 Z' fill='none' stroke='%23A9BCA6' stroke-width='2.2'/%3E%3Cpath d='M32 11 Q44 32 32 53 Q20 32 32 11 Z' fill='none' stroke='%23F4F2EC' stroke-width='1.8' stroke-opacity='0.9'/%3E%3Ccircle cx='32' cy='32' r='3.2' fill='%23D0B68A'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=4.4" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('visage_v32_theme');
+        if (t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+          var m = document.getElementById('meta-theme-color');
+          if (m) m.setAttribute('content', t === 'dark' ? '#111412' : '#F7F5F0');
+        }
+        if (localStorage.getItem('visage_v3_lang') === 'zh') {
+          document.documentElement.setAttribute('lang', 'zh-HK');
+        }
+        if (sessionStorage.getItem('visage_v4_wipe') === '1') {
+          document.documentElement.classList.add('is-page-entering');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="page-inner intro-complete">
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
+  <div id="page-veil" class="page-veil" aria-hidden="true">
+    <div class="veil-cols">
+      <span class="veil-col" style="--vc:0"></span>
+      <span class="veil-col" style="--vc:1"></span>
+      <span class="veil-col" style="--vc:2"></span>
+      <span class="veil-col" style="--vc:3"></span>
+    </div>
+    <span class="veil-seal" lang="zh-HK">呈</span>
+  </div>
+  <div class="page-ambient" aria-hidden="true">
+    <div class="hero-grid-lines"><span></span><span></span><span></span><span></span></div>
+    <div class="hero-grain"></div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark" data-nav aria-label="VI-SAGE 呈工作室 Home">
+        <svg class="brand-emblem" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <circle cx="14" cy="14" r="11.5" stroke="var(--warm)" stroke-width="1.15" stroke-opacity="0.72" />
+          <path d="M 3.5 14 Q 14 6.2 24.5 14 Q 14 21.8 3.5 14 Z" stroke="var(--accent)" stroke-width="1.2" />
+          <path d="M 14 3.5 Q 19.6 14 14 24.5 Q 8.4 14 14 3.5 Z" stroke="currentColor" stroke-width="1.05" stroke-opacity="0.85" />
+          <circle cx="14" cy="14" r="1.65" fill="var(--warm)" />
+        </svg>
+        <span>VI</span><span class="brand-dash" aria-hidden="true"></span><span>SAGE</span>
+        <span class="brand-zh" lang="zh-HK">呈工作室</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="work.html" data-nav data-i18n="nav.work">Work</a>
+        <a href="services.html" data-nav data-i18n="nav.services">Services</a>
+        <a href="pricing.html" data-nav data-i18n="nav.pricing">Pricing</a>
+        <a href="contact.html" class="is-current" aria-current="page" data-nav data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">繁</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Switch color theme">
+          <span class="theme-glyph" aria-hidden="true"></span>
+          <span id="header-theme-label" class="theme-btn-label" data-i18n="theme.toDark">Dark</span>
+        </button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link" data-nav><span data-i18n="nav.home">Home</span></a>
+        <a href="work.html" class="mobile-nav-link" data-nav><span data-i18n="nav.work">Work</span></a>
+        <a href="services.html" class="mobile-nav-link" data-nav><span data-i18n="nav.services">Services</span></a>
+        <a href="pricing.html" class="mobile-nav-link" data-nav><span data-i18n="nav.pricing">Pricing</span></a>
+        <a href="contact.html" class="mobile-nav-link" data-nav><span data-i18n="nav.contact">Contact</span></a>
+      </nav>
+      <div class="mobile-menu-foot">
+        <a href="mailto:justinchung.ck@gmail.com">justinchung.ck@gmail.com</a>
+        <a href="https://wa.me/85262139020" target="_blank" rel="noopener noreferrer">+852 6213 9020 (WhatsApp)</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="contact-page-band">
+      <div class="shell">
+        <a href="index.html" class="back-link" data-nav data-i18n="nav.backHome">&larr; Back to Home</a>
+
+        <div class="contact-split">
+          <div class="contact-left">
+            <h1 class="inner-title">
+              <span class="home-title-sans" data-i18n="con.title1">Contact</span>
+              <span class="home-title-serif" data-i18n="con.title2">Us.</span>
+            </h1>
+            <p class="inner-lead" data-i18n="con.lead">
+              Reach out anytime about Open Days, school websites, concerts, or original music—we’re happy to talk through dates and budget with zero pressure.
+            </p>
+
+            <div class="desk-block">
+              <div class="desk-row">
+                <span class="f-heading" data-i18n="con.teamLabel">Directors</span>
+                <div class="f-people">
+                  <div class="f-person"><strong data-i18n="con.p1Name">Justin Chung</strong><span data-i18n="con.p1Role">Managing Director — Web, Events, Ops &amp; Music</span></div>
+                  <div class="f-person"><strong data-i18n="con.p2Name">Venesse</strong><span data-i18n="con.p2Role">Creative Director — Identity, Print &amp; Art Direction</span></div>
+                </div>
+              </div>
+
+              <div class="desk-row">
+                <span class="f-heading" data-i18n="con.emailLabel">Email</span>
+                <div class="f-line">
+                  <a href="mailto:justinchung.ck@gmail.com" class="desk-big-link">justinchung.ck@gmail.com</a>
+                  <button type="button" class="copy-chip" data-copy-email data-i18n="foot.copy">Copy</button>
+                </div>
+              </div>
+
+              <div class="desk-row">
+                <span class="f-heading" data-i18n="con.waLabel">Phone &amp; WhatsApp</span>
+                <div class="f-line">
+                  <a href="tel:+85262139020" class="desk-big-link">+852 6213 9020</a>
+                  <div class="chip-group">
+                    <a href="tel:+85262139020" class="copy-chip" data-i18n="con.call">Call</a>
+                    <a href="https://wa.me/85262139020" target="_blank" rel="noopener noreferrer" class="copy-chip">WhatsApp</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="desk-row">
+                <span class="f-heading" data-i18n="con.baseLabel">Location</span>
+                <span class="desk-note" data-i18n="con.baseVal">Hong Kong (HKT, UTC+8) &middot; On-site campus &amp; LCSD venues</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <form id="inquiry-form" class="brief-form" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="inq-name" data-i18n="form.nameLabel">Your Name</label>
+                  <input type="text" id="inq-name" name="name" autocomplete="name" data-i18n-placeholder="form.namePlaceholder" placeholder="e.g. Ms. Chan" />
+                </div>
+                <div class="field">
+                  <label for="inq-org" data-i18n="form.orgLabel">School / Organization</label>
+                  <input type="text" id="inq-org" name="org" autocomplete="organization" data-i18n-placeholder="form.orgPlaceholder" placeholder="e.g. Music Society" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="inq-audience" data-i18n="form.audienceLabel">Organization Type</label>
+                  <div class="select-wrap">
+                    <select id="inq-audience" name="audience">
+                      <option value="school" data-i18n="form.audSchool">School (K–12 / Kindergarten)</option>
+                      <option value="arts" data-i18n="form.audArts">Arts / Music Organization</option>
+                      <option value="other" data-i18n="form.audOther">Other Cultural Initiative</option>
+                    </select>
+                    <svg class="select-chevron" viewBox="0 0 12 8" width="12" height="8" fill="none" aria-hidden="true">
+                      <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="field" id="inq-package-field">
+                  <label for="inq-package" data-i18n="form.packageLabel">Interested Package</label>
+                  <div class="select-wrap">
+                    <select id="inq-package" name="package">
+                      <option value="starter" data-i18n="form.pkgStarter">Starter Pilot</option>
+                      <option value="event" data-i18n="form.pkgEvent">Event &amp; Visual Pack</option>
+                      <option value="sonic" data-i18n="form.pkgSonic">PR &amp; Sonic Pack</option>
+                      <option value="addon-sonic" data-i18n="form.pkgAddonSonic">Sonic Branding (Add-On)</option>
+                      <option value="retainer" data-i18n="form.pkgRetainer">PR &amp; Web Retainer (Add-On)</option>
+                      <option value="custom" data-i18n="form.pkgCustom">General Enquiry</option>
+                    </select>
+                    <svg class="select-chevron" viewBox="0 0 12 8" width="12" height="8" fill="none" aria-hidden="true">
+                      <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inq-brief" data-i18n="form.briefLabel">Timeline &amp; Notes</label>
+                <textarea id="inq-brief" name="brief" rows="5" data-i18n-placeholder="form.briefPlaceholder" placeholder="Share your target date (Open Day, concert, website launch) and any goals..."></textarea>
+              </div>
+
+              <div class="brief-actions">
+                <button type="button" id="send-whatsapp-btn" class="btn btn-solid" data-i18n="form.sendWa">Send via WhatsApp &rarr;</button>
+                <button type="button" id="send-email-btn" class="btn btn-line" data-i18n="form.sendEmail">Send via Email</button>
+                <button type="button" id="copy-brief-btn" class="btn btn-line" data-i18n="form.copyBrief">Copy Message</button>
+              </div>
+
+              <p class="form-note" data-i18n="form.note">Opens directly in WhatsApp or your email app—nothing is stored on a server.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="f-col">
+          <span class="f-heading" data-i18n="foot.contactH">Contact</span>
+          <p class="f-team" data-i18n="foot.team">Justin Chung &amp; Venesse</p>
+          <div class="f-line">
+            <a href="mailto:justinchung.ck@gmail.com">justinchung.ck@gmail.com</a>
+            <button type="button" class="copy-chip" data-copy-email data-i18n="foot.copy">Copy</button>
+          </div>
+          <div class="f-line">
+            <a href="tel:+85262139020">+852 6213 9020</a>
+            <a href="https://wa.me/85262139020" target="_blank" rel="noopener noreferrer" class="copy-chip">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="f-col">
+          <span class="f-heading" data-i18n="foot.pagesH">Pages</span>
+          <nav class="f-links" aria-label="Footer pages">
+            <a href="index.html" data-nav data-i18n="nav.home">Home</a>
+            <a href="work.html" data-nav data-i18n="nav.work">Work</a>
+            <a href="services.html" data-nav data-i18n="nav.services">Services</a>
+            <a href="pricing.html" data-nav data-i18n="nav.pricing">Pricing</a>
+            <a href="contact.html" data-nav data-i18n="nav.contact">Contact</a>
+          </nav>
+        </div>
+
+        <div class="f-col">
+          <span class="f-heading" data-i18n="foot.linksH">Useful Links</span>
+          <div class="f-links">
+            <a href="https://wa.me/85262139020" target="_blank" rel="noopener noreferrer" data-i18n="foot.waLink">Start WhatsApp Chat &#8599;</a>
+            <button type="button" id="replay-intro" data-i18n="foot.replay">Replay Opening</button>
+            <button type="button" id="footer-lang-toggle" data-i18n="foot.switchLang">繁體中文</button>
+            <button type="button" id="footer-theme-toggle" data-i18n="foot.switchThemeDark">Dark Mode</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="foot.copyRight">&copy; 2027 VI-SAGE 呈工作室 &middot; Hong Kong</span>
+        <a href="#main-content" data-i18n="foot.backTop">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/i18n.js?v=4.4"></script>
+  <script src="js/main.js?v=4.4"></script>
+</body>
+</html>

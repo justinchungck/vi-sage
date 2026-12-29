@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>2027 Pricing — VI-SAGE | Hong Kong</title>
+  <meta name="description" content="Clear 2027 Founding Partner pilot pricing and standard terms for Hong Kong schools and arts organizations." />
+  <meta name="theme-color" content="#F7F5F0" id="meta-theme-color" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141916'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23D0B68A' stroke-width='2' stroke-opacity='0.8'/%3E%3Cpath d='M11 32 Q32 16 53 32 Q32 48 11 32 Z' fill='none' stroke='%23A9BCA6' stroke-width='2.2'/%3E%3Cpath d='M32 11 Q44 32 32 53 Q20 32 32 11 Z' fill='none' stroke='%23F4F2EC' stroke-width='1.8' stroke-opacity='0.9'/%3E%3Ccircle cx='32' cy='32' r='3.2' fill='%23D0B68A'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=4.4" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('visage_v32_theme');
+        if (t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+          var m = document.getElementById('meta-theme-color');
+          if (m) m.setAttribute('content', t === 'dark' ? '#111412' : '#F7F5F0');
+        }
+        if (localStorage.getItem('visage_v3_lang') === 'zh') {
+          document.documentElement.setAttribute('lang', 'zh-HK');
+        }
+        if (sessionStorage.getItem('visage_v4_wipe') === '1') {
+          document.documentElement.classList.add('is-page-entering');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="page-inner intro-complete">
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
+  <div id="page-veil" class="page-veil" aria-hidden="true">
+    <div class="veil-cols">
+      <span class="veil-col" style="--vc:0"></span>
+      <span class="veil-col" style="--vc:1"></span>
+      <span class="veil-col" style="--vc:2"></span>
+      <span class="veil-col" style="--vc:3"></span>
+    </div>
+    <span class="veil-seal" lang="zh-HK">呈</span>
+  </div>
+  <div class="page-ambient" aria-hidden="true">
+    <div class="hero-grid-lines"><span></span><span></span><span></span><span></span></div>
+    <div class="hero-grain"></div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark" data-nav aria-label="VI-SAGE 呈工作室 Home">
+        <svg class="brand-emblem" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <circle cx="14" cy="14" r="11.5" stroke="var(--warm)" stroke-width="1.15" stroke-opacity="0.72" />
+          <path d="M 3.5 14 Q 14 6.2 24.5 14 Q 14 21.8 3.5 14 Z" stroke="var(--accent)" stroke-width="1.2" />
+          <path d="M 14 3.5 Q 19.6 14 14 24.5 Q 8.4 14 14 3.5 Z" stroke="currentColor" stroke-width="1.05" stroke-opacity="0.85" />
+          <circle cx="14" cy="14" r="1.65" fill="var(--warm)" />
+        </svg>
+        <span>VI</span><span class="brand-dash" aria-hidden="true"></span><span>SAGE</span>
+        <span class="brand-zh" lang="zh-HK">呈工作室</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="work.html" data-nav data-i18n="nav.work">Work</a>
+        <a href="services.html" data-nav data-i18n="nav.services">Services</a>
+        <a href="pricing.html" class="is-current" aria-current="page" data-nav data-i18n="nav.pricing">Pricing</a>
+        <a href="contact.html" data-nav data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">繁</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Switch color theme">
+          <span class="theme-glyph" aria-hidden="true"></span>
+          <span id="header-theme-label" class="theme-btn-label" data-i18n="theme.toDark">Dark</span>
+        </button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link" data-nav><span data-i18n="nav.home">Home</span></a>
+        <a href="work.html" class="mobile-nav-link" data-nav><span data-i18n="nav.work">Work</span></a>
+        <a href="services.html" class="mobile-nav-link" data-nav><span data-i18n="nav.services">Services</span></a>
+        <a href="pricing.html" class="mobile-nav-link" data-nav><span data-i18n="nav.pricing">Pricing</span></a>
+        <a href="contact.html" class="mobile-nav-link" data-nav><span data-i18n="nav.contact">Contact</span></a>
+      </nav>
+      <div class="mobile-menu-foot">
+        <a href="mailto:justinchung.ck@gmail.com">justinchung.ck@gmail.com</a>
+        <a href="https://wa.me/85262139020" target="_blank" rel="noopener noreferrer">+852 6213 9020 (WhatsApp)</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="inner-hero">
+      <div class="shell">
+        <a href="index.html" class="back-link" data-nav data-i18n="nav.backHome">&larr; Back to Home</a>
+        <div class="rates-hero-row">
+          <div>
+            <h1 class="inner-title">
+              <span class="home-title-sans" data-i18n="price.title1">2027</span>
+              <span class="home-title-serif" data-i18n="price.title2">Pricing.</span>
+            </h1>
+            <p class="inner-lead" data-i18n="price.note">
+              Founding Partner pilot rates are available for a limited number of Q1–Q2 2027 case-study partners.
+            </p>
+          </div>
+
+          <div class="rate-switch" role="group" aria-label="Pricing mode">
+            <button type="button" class="rate-btn is-active" data-rate="founding" aria-pressed="true" data-i18n="price.mFounding">Founding Partner</button>
+            <button type="button" class="rate-btn" data-rate="standard" aria-pressed="false" data-i18n="price.mStandard">Standard Rates</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-section">
+      <div class="shell">
+        <div class="ledger-table" id="ledger-table" data-rate-mode="founding">
+          <div class="ledger-head" aria-hidden="true">
+            <span data-i18n="price.hPkg">Package &amp; Overview</span>
+            <span class="align-right" data-i18n="price.hFee">Fee</span>
+            <span class="align-right" data-i18n="price.hAction">Actions</span>
+          </div>
+
+          <!-- Starter Pilot (Open by default for immediate clarity) -->
+          <div class="ledger-row is-open" data-ledger-row>
+            <div class="ledger-main-row">
+              <div class="l-main">
+                <h2 class="l-title" data-i18n="price.p1T">Starter Pilot: Website, Leaflet &amp; Brand Refresh</h2>
+                <p class="l-scope" data-i18n="price.p1S">Identity refresh &middot; 5–6 page bilingual static site &middot; leaflet &amp; social templates</p>
+              </div>
+              <div class="l-price mono">
+                <span class="price-current" data-founding="HK$10,000 – $16,000" data-standard="HK$22,000 – $35,000">HK$10,000 – $16,000</span>
+                <span class="price-ref" data-founding-en="Standard HK$22k–$35k" data-founding-zh="標準 HK$22k–$35k" data-standard-en="Pilot HK$10k–$16k" data-standard-zh="試點 HK$10k–$16k">Standard HK$22k–$35k</span>
+              </div>
+              <div class="l-actions">
+                <button type="button" class="l-details-btn" aria-expanded="true" aria-controls="detail-p01" data-details-toggle>− Hide</button>
+                <a href="contact.html?pack=starter&rate=founding" class="l-select" data-select-link="starter" data-i18n="price.enquire">Enquire &rarr;</a>
+              </div>
+            </div>
+            <div class="ledger-detail" id="detail-p01">
+              <div class="ledger-detail-inner">
+                <ul>
+                  <li data-i18n="price.p1D1">Visual identity refresh (palette, bilingual typography, concise brand guide)</li>
+                  <li data-i18n="price.p1D2">Mobile-first bilingual static website (up to 5–6 pages)</li>
+                  <li data-i18n="price.p1D3">Print-ready leaflet &amp; reusable IG/FB PR templates</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event & Visual Pack -->
+          <div class="ledger-row" data-ledger-row>
+            <div class="ledger-main-row">
+              <div class="l-main">
+                <h2 class="l-title" data-i18n="price.p2T">Event Organizing &amp; Full Visual Pack</h2>
+                <p class="l-scope" data-i18n="price.p2S">Concert/event ops &middot; key visual &middot; editorial programme book &middot; signage</p>
+              </div>
+              <div class="l-price mono">
+                <span class="price-current" data-founding="HK$15,000 – $20,000" data-standard="HK$28,000 – $48,000">HK$15,000 – $20,000</span>
+                <span class="price-ref" data-founding-en="Standard HK$28k–$48k" data-founding-zh="標準 HK$28k–$48k" data-standard-en="Pilot HK$15k–$20k" data-standard-zh="試點 HK$15k–$20k">Standard HK$28k–$48k</span>
+              </div>
+              <div class="l-actions">
+                <button type="button" class="l-details-btn" aria-expanded="false" aria-controls="detail-p02" data-details-toggle>+ Details</button>
+                <a href="contact.html?pack=event&rate=founding" class="l-select" data-select-link="event" data-i18n="price.enquire">Enquire &rarr;</a>
+              </div>
+            </div>
+            <div class="ledger-detail" id="detail-p02">
+              <div class="ledger-detail-inner">
+                <ul>
+                  <li data-i18n="price.p2D1">End-to-end event / concert coordination (rundown, ticketing &amp; LCSD venue ops)</li>
+                  <li data-i18n="price.p2D2">Key visual &amp; campaign graphics across print and digital</li>
+                  <li data-i18n="price.p2D3">Editorial print programme book, leaflets, stage backdrop &amp; signage</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- PR & Sonic Pack -->
+          <div class="ledger-row is-featured" data-ledger-row>
+            <div class="ledger-main-row">
+              <div class="l-main">
+                <h2 class="l-title" data-i18n="price.p3T">School PR, Showcase &amp; Sonic Branding Pack</h2>
+                <p class="l-scope" data-i18n="price.p3S">Open Day/Anniversary campaign &middot; original composed music &middot; showcase ops</p>
+              </div>
+              <div class="l-price mono">
+                <span class="price-current" data-founding="HK$16,000 – $22,000" data-standard="HK$25,000 – $45,000">HK$16,000 – $22,000</span>
+                <span class="price-ref" data-founding-en="Standard HK$25k–$45k" data-founding-zh="標準 HK$25k–$45k" data-standard-en="Pilot HK$16k–$22k" data-standard-zh="試點 HK$16k–$22k">Standard HK$25k–$45k</span>
+              </div>
+              <div class="l-actions">
+                <button type="button" class="l-details-btn" aria-expanded="false" aria-controls="detail-p03" data-details-toggle>+ Details</button>
+                <a href="contact.html?pack=sonic&rate=founding" class="l-select" data-select-link="sonic" data-i18n="price.enquire">Enquire &rarr;</a>
+              </div>
+            </div>
+            <div class="ledger-detail" id="detail-p03">
+              <div class="ledger-detail-inner">
+                <ul>
+                  <li data-i18n="price.p3D1">Open Day / Anniversary visual campaign (leaflets, banners, keepsakes)</li>
+                  <li data-i18n="price.p3D2">Original music composed for promo video, website, or showcase intro</li>
+                  <li data-i18n="price.p3D3">Event organizing &amp; bespoke school ensemble support</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add-On: Sonic Branding -->
+          <div class="ledger-row" data-ledger-row>
+            <div class="ledger-main-row">
+              <div class="l-main">
+                <h2 class="l-title" data-i18n="price.a1T">Add-On: Original Sonic Branding / Video Music</h2>
+                <p class="l-scope" data-i18n="price.a1S">60–120s custom composed &amp; produced original audio track</p>
+              </div>
+              <div class="l-price mono">
+                <span class="price-current" data-founding="HK$5,000 – $8,000" data-standard="HK$8,000 – $15,000">HK$5,000 – $8,000</span>
+                <span class="price-ref" data-founding-en="Standard HK$8k–$15k" data-founding-zh="標準 HK$8k–$15k" data-standard-en="Pilot HK$5k–$8k" data-standard-zh="試點 HK$5k–$8k">Standard HK$8k–$15k</span>
+              </div>
+              <div class="l-actions">
+                <button type="button" class="l-details-btn" aria-expanded="false" aria-controls="detail-a01" data-details-toggle>+ Details</button>
+                <a href="contact.html?pack=addon-sonic&rate=founding" class="l-select" data-select-link="addon-sonic" data-i18n="price.enquire">Enquire &rarr;</a>
+              </div>
+            </div>
+            <div class="ledger-detail" id="detail-a01">
+              <div class="ledger-detail-inner">
+                <ul>
+                  <li data-i18n="price.a1D1">Original music written for school/arts promo videos, websites, or concert openings</li>
+                  <li data-i18n="price.a1D2">Mastered stereo deliverables + short 15s sting cutdown included</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add-On: Retainer -->
+          <div class="ledger-row" data-ledger-row>
+            <div class="ledger-main-row">
+              <div class="l-main">
+                <h2 class="l-title" data-i18n="price.a2T">Add-On: Ongoing PR, Web &amp; Media Retainer</h2>
+                <p class="l-scope" data-i18n="price.a2S">Monthly site updates, hosting care &amp; 2–4 PR visuals/posts</p>
+              </div>
+              <div class="l-price mono">
+                <span class="price-current" data-founding-en="Custom quote" data-founding-zh="按專案報價" data-standard-en="HK$6,000 – $10,000 / mo" data-standard-zh="HK$6,000 – $10,000 / 月">Custom quote</span>
+                <span class="price-ref" data-founding-en="Standard HK$6k–$10k / mo" data-founding-zh="標準 HK$6k–$10k / 月" data-standard-en="Pilot custom quote" data-standard-zh="試點按專案報價">Standard HK$6k–$10k / mo</span>
+              </div>
+              <div class="l-actions">
+                <button type="button" class="l-details-btn" aria-expanded="false" aria-controls="detail-a02" data-details-toggle>+ Details</button>
+                <a href="contact.html?pack=retainer&rate=founding" class="l-select" data-select-link="retainer" data-i18n="price.enquire">Enquire &rarr;</a>
+              </div>
+            </div>
+            <div class="ledger-detail" id="detail-a02">
+              <div class="ledger-detail-inner">
+                <ul>
+                  <li data-i18n="price.a2D1">Monthly bilingual website updates and hosting maintenance</li>
+                  <li data-i18n="price.a2D2">2–4 PR visuals, leaflets, or social posts per month</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-section">
+      <div class="shell">
+        <div class="terms-matrix">
+          <div class="term-cell">
+            <span class="term-k" data-i18n="price.t1K">Payment</span>
+            <p data-i18n="price.t1V">50% deposit on confirmation; 50% balance on final delivery. School &amp; NGO cheque/invoice terms available.</p>
+          </div>
+          <div class="term-cell">
+            <span class="term-k" data-i18n="price.t2K">Revisions</span>
+            <p data-i18n="price.t2V">2 consolidated rounds via 1 designated contact. Extra rounds billed at HK$800/hour.</p>
+          </div>
+          <div class="term-cell">
+            <span class="term-k" data-i18n="price.t3K">Third-Party Costs</span>
+            <p data-i18n="price.t3V">Printing, venue fees, paid fonts/stock, and external crew quoted transparently strictly at cost.</p>
+          </div>
+          <div class="term-cell">
+            <span class="term-k" data-i18n="price.t4K">Case Study Note</span>
+            <p data-i18n="price.t4V">Founding Partner rates include permission for VI-SAGE to feature final visuals and audio after public launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-band">
+      <div class="shell">
+        <a href="contact.html" class="next-link" data-nav>
+          <span class="mono idx" data-i18n="next.label">NEXT</span>
+          <span class="next-title" data-i18n="next.contact">Contact Us</span>
+          <span class="portal-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="f-col">
+          <span class="f-heading" data-i18n="foot.contactH">Contact</span>
+          <p class="f-team" data-i18n="foot.team">Justin Chung &amp; Venesse</p>
+          <div class="f-line">
+            <a href="mailto:justinchung.ck@gmail.com">justinchung.ck@gmail.com</a>
+            <button type="button" class="copy-chip" data-copy-email data-i18n="foot.copy">Copy</button>
+          </div>
+          <div class="f-line">
+            <a href="tel:+85262139020">+852 6213 9020</a>
+            <a href="https://wa.me/85262139020" target="_blank" rel="noopener noreferrer" class="copy-chip">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="f-col">
+          <span class="f-heading" data-i18n="foot.pagesH">Pages</span>
+          <nav class="f-links" aria-label="Footer pages">
+            <a href="index.html" data-nav data-i18n="nav.home">Home</a>
+            <a href="work.html" data-nav data-i18n="nav.work">Work</a>
+            <a href="services.html" data-nav data-i18n="nav.services">Services</a>
+            <a href="pricing.html" data-nav data-i18n="nav.pricing">Pricing</a>
+            <a href="contact.html" data-nav data-i18n="nav.contact">Contact</a>
+          </nav>
+        </div>
+
+        <div class="f-col">
+          <span class="f-heading" data-i18n="foot.linksH">Useful Links</span>
+          <div class="f-links">
+            <a href="https://wa.me/85262139020" target="_blank" rel="noopener noreferrer" data-i18n="foot.waLink">Start WhatsApp Chat &#8599;</a>
+            <button type="button" id="replay-intro" data-i18n="foot.replay">Replay Opening</button>
+            <button type="button" id="footer-lang-toggle" data-i18n="foot.switchLang">繁體中文</button>
+            <button type="button" id="footer-theme-toggle" data-i18n="foot.switchThemeDark">Dark Mode</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="foot.copyRight">&copy; 2027 VI-SAGE 呈工作室 &middot; Hong Kong</span>
+        <a href="#main-content" data-i18n="foot.backTop">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/i18n.js?v=4.4"></script>
+  <script src="js/main.js?v=4.4"></script>
+</body>
+</html>
