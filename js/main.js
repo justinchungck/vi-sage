@@ -16,7 +16,7 @@
       try { return localStorage.getItem('visage_v3_lang') === 'zh' ? 'zh' : 'en'; } catch (e) { return 'en'; }
     })(),
     theme: (function () {
-      try { return localStorage.getItem('visage_v32_theme') === 'dark' ? 'dark' : 'light'; } catch (e) { return 'light'; }
+      try { return localStorage.getItem('visage_v45_theme') === 'light' ? 'light' : 'dark'; } catch (e) { return 'dark'; }
     })(),
     rateMode: params.get('rate') === 'standard' ? 'standard' : 'founding',
     introFinished: !isHome,
@@ -92,7 +92,7 @@
     state.timers.push(setTimeout(function () {
       preloaderEl.classList.add('is-done');
       preloaderEl.setAttribute('aria-hidden', 'true');
-    }, 980));
+    }, 1200));
   }
 
   function runIntro() {
@@ -173,7 +173,7 @@
       e.preventDefault();
       veil.classList.remove('is-revealing');
       veil.classList.add('is-leaving');
-      setTimeout(function () { window.location.href = href; }, 440);
+      setTimeout(function () { window.location.href = href; }, 480);
     });
   });
 
@@ -185,7 +185,7 @@
   });
 
   /* ------------------------------------------------------------------------
-     3. THEME TOGGLE (Default: Warm Daylight Light, clearly labeled Dark/Light)
+     3. THEME TOGGLE (Default: Venesse #4D5751 Sage-Slate, Light #F7FFF9 toggle)
      ------------------------------------------------------------------------ */
   var themeBtn = document.getElementById('theme-toggle');
   var headerThemeLabel = document.getElementById('header-theme-label');
@@ -200,9 +200,9 @@
   function applyTheme(theme) {
     state.theme = theme === 'dark' ? 'dark' : 'light';
     document.documentElement.setAttribute('data-theme', state.theme);
-    if (metaTheme) metaTheme.setAttribute('content', state.theme === 'dark' ? '#111412' : '#F7F5F0');
+    if (metaTheme) metaTheme.setAttribute('content', state.theme === 'light' ? '#F7FFF9' : '#4D5751');
     syncThemeLabel();
-    try { localStorage.setItem('visage_v32_theme', state.theme); } catch (e) {}
+    try { localStorage.setItem('visage_v45_theme', state.theme); } catch (e) {}
   }
 
   if (themeBtn) themeBtn.addEventListener('click', function () { applyTheme(state.theme === 'dark' ? 'light' : 'dark'); });
@@ -249,7 +249,7 @@
     var STEPS = 44;
     var HOLD_MS = 5200;
     var MORPH_MS = 2300;
-    var EMERGE_MS = 1250;
+    var EMERGE_MS = 1550;
 
     var SHAPE_META = [
       { en: 'VISAGE · Face of Every Group', zh: '面貌 · 塑造專屬形象' },
@@ -467,9 +467,9 @@
       var fullR = isWide ? Math.min(sw * 0.225, sh * 0.365, 290) : Math.min(sw * 0.43, 190);
       var baseR = fullR * (0.06 + 0.94 * emerge);
 
-      var inkRgb = cssRgb('--sculpt-ink', '25, 26, 24');
-      var accRgb = cssRgb('--sculpt-accent', '43, 76, 60');
-      var warmRgb = cssRgb('--sculpt-warm', '176, 141, 91');
+      var inkRgb = cssRgb('--sculpt-ink', '247, 255, 249');
+      var accRgb = cssRgb('--sculpt-accent', '146, 176, 154');
+      var warmRgb = cssRgb('--sculpt-warm', '181, 208, 188');
 
       var grad = sCtx.createRadialGradient(cx, cy, baseR * 0.06, cx, cy, baseR * 1.65);
       grad.addColorStop(0, 'rgba(' + warmRgb + ', ' + (0.14 * emerge).toFixed(3) + ')');
@@ -1038,7 +1038,7 @@
         requestAnimationFrame(function () {
           document.documentElement.classList.remove('is-page-entering');
           veil.classList.add('is-revealing');
-          setTimeout(function () { veil.classList.remove('is-revealing'); }, 700);
+          setTimeout(function () { veil.classList.remove('is-revealing'); }, 760);
         });
       });
     }

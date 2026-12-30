@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>VI-SAGE — Design, Web, Events &amp; Original Music | Hong Kong</title>
   <meta name="description" content="A friendly, reliable Hong Kong studio for schools and arts organizations—handling visual identity, bilingual websites, concerts, Open Days, and original music." />
-  <meta name="theme-color" content="#F7F5F0" id="meta-theme-color" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141916'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23D0B68A' stroke-width='2' stroke-opacity='0.8'/%3E%3Cpath d='M11 32 Q32 16 53 32 Q32 48 11 32 Z' fill='none' stroke='%23A9BCA6' stroke-width='2.2'/%3E%3Cpath d='M32 11 Q44 32 32 53 Q20 32 32 11 Z' fill='none' stroke='%23F4F2EC' stroke-width='1.8' stroke-opacity='0.9'/%3E%3Ccircle cx='32' cy='32' r='3.2' fill='%23D0B68A'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#4D5751" id="meta-theme-color" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%234D5751'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%2392B09A' stroke-width='2' stroke-opacity='0.85'/%3E%3Cpath d='M11 32 Q32 16 53 32 Q32 48 11 32 Z' fill='none' stroke='%2392B09A' stroke-width='2.2'/%3E%3Cpath d='M32 11 Q44 32 32 53 Q20 32 32 11 Z' fill='none' stroke='%23F7FFF9' stroke-width='1.8' stroke-opacity='0.92'/%3E%3Ccircle cx='32' cy='32' r='3.2' fill='%2392B09A'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=4.4" />
+  <link rel="stylesheet" href="css/styles.css?v=4.5" />
   <script>
     (function () {
       try {
-        var t = localStorage.getItem('visage_v32_theme');
+        var t = localStorage.getItem('visage_v45_theme');
         if (t === 'dark' || t === 'light') {
           document.documentElement.setAttribute('data-theme', t);
           var m = document.getElementById('meta-theme-color');
-          if (m) m.setAttribute('content', t === 'dark' ? '#111412' : '#F7F5F0');
+          if (m) m.setAttribute('content', t === 'light' ? '#F7FFF9' : '#4D5751');
         }
         if (localStorage.getItem('visage_v3_lang') === 'zh') {
           document.documentElement.setAttribute('lang', 'zh-HK');
@@ -34,23 +34,13 @@
 <body class="page-home">
   <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
   <div id="page-veil" class="page-veil" aria-hidden="true">
-    <div class="veil-cols">
-      <span class="veil-col" style="--vc:0"></span>
-      <span class="veil-col" style="--vc:1"></span>
-      <span class="veil-col" style="--vc:2"></span>
-      <span class="veil-col" style="--vc:3"></span>
-    </div>
+    <div class="veil-mist"></div>
     <span class="veil-seal" lang="zh-HK">呈</span>
   </div>
 
   <!-- Presenting Aperture & Tuning Line Opening -->
   <div id="preloader" class="preloader" role="dialog" aria-modal="true" aria-label="VI-SAGE 呈工作室 opening">
-    <div class="curtain-cols" aria-hidden="true">
-      <span class="curtain-col" style="--c:0"></span>
-      <span class="curtain-col" style="--c:1"></span>
-      <span class="curtain-col" style="--c:2"></span>
-      <span class="curtain-col" style="--c:3"></span>
-    </div>
+    <div class="preloader-mist" aria-hidden="true"></div>
     <div class="preloader-guides" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
     <div class="preloader-ui">
       <div class="preloader-bar mono">
@@ -59,13 +49,13 @@
       </div>
       <div class="preloader-center">
         <svg class="preloader-emblem" viewBox="0 0 360 360" fill="none" aria-hidden="true">
-          <circle class="emb-ring emb-ring--outer" cx="180" cy="180" r="156" stroke="rgba(208,182,138,0.24)" stroke-width="0.9" />
-          <path class="emb-ring emb-ring--orb1" d="M 38 180 Q 180 68 322 180 Q 180 292 38 180 Z" stroke="rgba(169,188,166,0.24)" stroke-width="0.85" />
-          <path class="emb-ring emb-ring--orb2" d="M 180 34 Q 252 180 180 326 Q 108 180 180 34 Z" stroke="rgba(244,242,236,0.14)" stroke-width="0.75" />
-          <line class="emb-axis" x1="180" y1="10" x2="180" y2="34" stroke="rgba(208,182,138,0.45)" stroke-width="0.9" />
-          <line class="emb-axis" x1="180" y1="326" x2="180" y2="350" stroke="rgba(208,182,138,0.45)" stroke-width="0.9" />
-          <circle class="emb-node" cx="180" cy="22" r="2.2" fill="#D0B68A" />
-          <circle class="emb-node" cx="180" cy="338" r="2.2" fill="#D0B68A" />
+          <circle class="emb-ring emb-ring--outer" cx="180" cy="180" r="156" stroke="var(--accent)" stroke-opacity="0.34" stroke-width="0.9" />
+          <path class="emb-ring emb-ring--orb1" d="M 38 180 Q 180 68 322 180 Q 180 292 38 180 Z" stroke="var(--accent)" stroke-opacity="0.38" stroke-width="0.85" />
+          <path class="emb-ring emb-ring--orb2" d="M 180 34 Q 252 180 180 326 Q 108 180 180 34 Z" stroke="var(--ink)" stroke-opacity="0.2" stroke-width="0.75" />
+          <line class="emb-axis" x1="180" y1="10" x2="180" y2="34" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="0.9" />
+          <line class="emb-axis" x1="180" y1="326" x2="180" y2="350" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="0.9" />
+          <circle class="emb-node" cx="180" cy="22" r="2.2" fill="var(--accent)" />
+          <circle class="emb-node" cx="180" cy="338" r="2.2" fill="var(--accent)" />
         </svg>
         <div class="preloader-wordmark" aria-label="VI-SAGE">
           <span class="wm-left">
@@ -128,7 +118,7 @@
 
         <button type="button" id="theme-toggle" class="theme-btn" aria-label="Switch color theme">
           <span class="theme-glyph" aria-hidden="true"></span>
-          <span id="header-theme-label" class="theme-btn-label" data-i18n="theme.toDark">Dark</span>
+          <span id="header-theme-label" class="theme-btn-label" data-i18n="theme.toLight">Light</span>
         </button>
 
         <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
@@ -238,7 +228,7 @@
             <a href="https://wa.me/85262139020" target="_blank" rel="noopener noreferrer" data-i18n="foot.waLink">Start WhatsApp Chat &#8599;</a>
             <button type="button" id="replay-intro" data-i18n="foot.replay">Replay Opening</button>
             <button type="button" id="footer-lang-toggle" data-i18n="foot.switchLang">繁體中文</button>
-            <button type="button" id="footer-theme-toggle" data-i18n="foot.switchThemeDark">Dark Mode</button>
+            <button type="button" id="footer-theme-toggle" data-i18n="foot.switchThemeLight">Light Mode</button>
           </div>
         </div>
       </div>
@@ -251,7 +241,7 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="js/i18n.js?v=4.4"></script>
-  <script src="js/main.js?v=4.4"></script>
+  <script src="js/i18n.js?v=4.5"></script>
+  <script src="js/main.js?v=4.5"></script>
 </body>
 </html>
