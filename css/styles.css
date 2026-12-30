@@ -33,30 +33,31 @@
   --header-h: 64px;
   --radius: 4px;
 
-  /* Venesse 60-30-10 Sage-Slate Default (WCAG AA+ enforced) */
-  --bg: #4D5751;           /* 60% Dominant background */
-  --bg-surface: #454E49;
-  --bg-footer: #424B46;
-  --bg-header: rgba(77, 87, 81, 0.90);
-  --bg-hover: rgba(247, 255, 249, 0.06);
-  --ink: #F7FFF9;          /* 30% Secondary brand ink (7.37:1 AAA on #4D5751) */
-  --ink-muted: #DCE7DF;    /* 5.91:1 AA+ */
-  --ink-faint: #C6D6CB;    /* 4.96:1 AA */
-  --rule: rgba(247, 255, 249, 0.16);
-  --rule-strong: rgba(247, 255, 249, 0.34);
-  --accent: #92B09A;       /* 10% Brand sage accent (large text / CTAs / shapes) */
-  --accent-text: #B5D0BC;  /* 4.54:1 AA small-text sage on #4D5751 */
-  --accent-soft: rgba(146, 176, 154, 0.16);
+  /* Venesse 60-30-10 Darker Sage-Charcoal Default (WCAG AA+ enforced) */
+  --bg: #262E2A;           /* Darker dominant sage-charcoal background */
+  --bg-surface: #202723;
+  --bg-footer: #1C231F;
+  --bg-header: rgba(38, 46, 42, 0.90);
+  --bg-hover: rgba(247, 255, 249, 0.055);
+  --ink: #F7FFF9;          /* 13.69:1 AAA on #262E2A */
+  --ink-muted: #D3E0D7;    /* 10.23:1 AAA */
+  --ink-faint: #ADC0B3;    /* 7.28:1 AAA */
+  --rule: rgba(247, 255, 249, 0.14);
+  --rule-strong: rgba(247, 255, 249, 0.30);
+  --accent: #92B09A;       /* 5.91:1 AA+ directly on #262E2A */
+  --accent-text: #92B09A;  /* 5.91:1 AA+ even on small text */
+  --accent-soft: rgba(146, 176, 154, 0.14);
   --warm: #92B09A;
   --btn-bg: #92B09A;
   --btn-ink: #1E2621;      /* 6.57:1 AA+ dark ink on #92B09A CTA */
   --btn-hover-bg: #F7FFF9;
   --btn-hover-ink: #1E2621;
+  --btn-outline: rgba(247, 255, 249, 0.34);
   --sculpt-ink: 247, 255, 249;
   --sculpt-accent: 146, 176, 154;
   --sculpt-warm: 181, 208, 188;
   --grain-opacity: 0.026;
-  --grid-line: rgba(247, 255, 249, 0.055);
+  --grid-line: rgba(247, 255, 249, 0.05);
 }
 
 html[data-theme="light"] {
@@ -71,18 +72,61 @@ html[data-theme="light"] {
   --rule: rgba(77, 87, 81, 0.15);
   --rule-strong: rgba(77, 87, 81, 0.32);
   --accent: #4D5751;
-  --accent-text: #3F5947;  /* 7.3:1 AAA */
+  --accent-text: #3F5947;  /* 7.55:1 AAA */
   --accent-soft: rgba(146, 176, 154, 0.18);
   --warm: #6E8F78;
-  --btn-bg: #4D5751;
-  --btn-ink: #F7FFF9;      /* 7.37:1 AAA */
-  --btn-hover-bg: #92B09A;
-  --btn-hover-ink: #1E2621;/* 6.57:1 AA+ */
+  --btn-bg: #92B09A;       /* #92B09A filled CTAs in Light mode too */
+  --btn-ink: #1E2621;      /* 6.57:1 AA+ dark ink on #92B09A */
+  --btn-hover-bg: #4D5751;
+  --btn-hover-ink: #F7FFF9;/* 7.37:1 AAA */
+  --btn-outline: #92B09A;  /* #92B09A outlines in Light mode */
   --sculpt-ink: 77, 87, 81;
   --sculpt-accent: 77, 87, 81;
   --sculpt-warm: 110, 143, 120;
   --grain-opacity: 0.020;
   --grid-line: rgba(77, 87, 81, 0.05);
+}
+
+/* Light mode: unify all filled & outline buttons/controls on #92B09A */
+html[data-theme="light"] .btn-line,
+html[data-theme="light"] .audio-sig,
+html[data-theme="light"] .audio-inline,
+html[data-theme="light"] .l-details-btn,
+html[data-theme="light"] .copy-chip,
+html[data-theme="light"] .lang-toggle,
+html[data-theme="light"] .theme-btn,
+html[data-theme="light"] .menu-toggle,
+html[data-theme="light"] .rate-switch,
+html[data-theme="light"] .svc-tabs {
+  border-color: #92B09A;
+  color: var(--ink);
+}
+html[data-theme="light"] .btn-line,
+html[data-theme="light"] .audio-sig,
+html[data-theme="light"] .audio-inline,
+html[data-theme="light"] .l-details-btn {
+  border-width: 1.5px;
+}
+html[data-theme="light"] .btn-line:hover,
+html[data-theme="light"] .audio-sig:hover,
+html[data-theme="light"] .audio-sig.is-playing,
+html[data-theme="light"] .audio-inline:hover,
+html[data-theme="light"] .audio-inline.is-playing,
+html[data-theme="light"] .l-details-btn:hover,
+html[data-theme="light"] .copy-chip:hover,
+html[data-theme="light"] .theme-btn:hover {
+  border-color: #92B09A;
+  background: rgba(146, 176, 154, 0.2);
+  color: var(--ink);
+}
+html[data-theme="light"] .rate-btn,
+html[data-theme="light"] .svc-tab {
+  border-right-color: rgba(146, 176, 154, 0.55);
+}
+html[data-theme="light"] .rate-btn.is-active,
+html[data-theme="light"] .svc-tab.is-active {
+  background: #92B09A;
+  color: #1E2621;
 }
 
 /* ==========================================================================
@@ -802,7 +846,7 @@ main,
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(100deg, var(--bg) 0%, var(--bg) 33%, rgba(77, 87, 81, 0.78) 49%, rgba(77, 87, 81, 0) 68%);
+  background: linear-gradient(100deg, var(--bg) 0%, var(--bg) 33%, rgba(38, 46, 42, 0.78) 49%, rgba(38, 46, 42, 0) 68%);
   pointer-events: none;
 }
 html[data-theme="light"] .hero-backdrop::after {
@@ -810,7 +854,7 @@ html[data-theme="light"] .hero-backdrop::after {
 }
 @media (max-width: 759px) {
   .hero-backdrop::after {
-    background: linear-gradient(180deg, rgba(77, 87, 81, 0.48) 0%, rgba(77, 87, 81, 0.86) 44%, var(--bg) 78%);
+    background: linear-gradient(180deg, rgba(38, 46, 42, 0.48) 0%, rgba(38, 46, 42, 0.86) 44%, var(--bg) 78%);
   }
   html[data-theme="light"] .hero-backdrop::after {
     background: linear-gradient(180deg, rgba(247, 255, 249, 0.56) 0%, rgba(247, 255, 249, 0.90) 44%, var(--bg) 78%);
