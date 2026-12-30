@@ -1,7 +1,7 @@
 /* ==========================================================================
-   VI-SAGE v4.5 — Accessible 60-30-10 Sage-Slate Monograph Stylesheet
-   Default (60/30/10): #4D5751 dominant · #F7FFF9 secondary · #92B09A CTA
-   Toggle (Light):     #F7FFF9 paper    · #2A332E ink       · #4D5751 CTA
+   VI-SAGE v4.7 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
+   Default (Dark):     #161B18 dominant · #F7FFF9 secondary · #92B09A CTA
+   Toggle (Light):     #F7FFF9 paper    · #2A332E ink       · #92B09A buttons
    WCAG AA+ contrast · 16px base · ≥40px tap targets · Soft gradient transitions
    ========================================================================== */
 
@@ -33,25 +33,25 @@
   --header-h: 64px;
   --radius: 4px;
 
-  /* Venesse 60-30-10 Darker Sage-Charcoal Default (WCAG AA+ enforced) */
-  --bg: #262E2A;           /* Darker dominant sage-charcoal background */
-  --bg-surface: #202723;
-  --bg-footer: #1C231F;
-  --bg-header: rgba(38, 46, 42, 0.90);
-  --bg-hover: rgba(247, 255, 249, 0.055);
-  --ink: #F7FFF9;          /* 13.69:1 AAA on #262E2A */
-  --ink-muted: #D3E0D7;    /* 10.23:1 AAA */
-  --ink-faint: #ADC0B3;    /* 7.28:1 AAA */
-  --rule: rgba(247, 255, 249, 0.14);
-  --rule-strong: rgba(247, 255, 249, 0.30);
-  --accent: #92B09A;       /* 5.91:1 AA+ directly on #262E2A */
-  --accent-text: #92B09A;  /* 5.91:1 AA+ even on small text */
+  /* Venesse 60-30-10 Deep Obsidian-Sage Default (WCAG AAA enforced) */
+  --bg: #161B18;           /* Deep obsidian-sage charcoal background */
+  --bg-surface: #111613;
+  --bg-footer: #0E1210;
+  --bg-header: rgba(22, 27, 24, 0.90);
+  --bg-hover: rgba(247, 255, 249, 0.045);
+  --ink: #F7FFF9;          /* 17.1:1 AAA on #161B18 */
+  --ink-muted: #D3E0D7;    /* 12.8:1 AAA */
+  --ink-faint: #ADC0B3;    /* 9.1:1 AAA */
+  --rule: rgba(247, 255, 249, 0.13);
+  --rule-strong: rgba(247, 255, 249, 0.28);
+  --accent: #92B09A;       /* 7.4:1 AAA directly on #161B18 */
+  --accent-text: #92B09A;  /* 7.4:1 AAA even on small text */
   --accent-soft: rgba(146, 176, 154, 0.14);
   --warm: #92B09A;
   --btn-bg: #92B09A;
-  --btn-ink: #1E2621;      /* 6.57:1 AA+ dark ink on #92B09A CTA */
+  --btn-ink: #161B18;      /* 7.4:1 AAA dark ink on #92B09A CTA */
   --btn-hover-bg: #F7FFF9;
-  --btn-hover-ink: #1E2621;
+  --btn-hover-ink: #161B18;
   --btn-outline: rgba(247, 255, 249, 0.34);
   --sculpt-ink: 247, 255, 249;
   --sculpt-accent: 146, 176, 154;
@@ -846,7 +846,7 @@ main,
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(100deg, var(--bg) 0%, var(--bg) 33%, rgba(38, 46, 42, 0.78) 49%, rgba(38, 46, 42, 0) 68%);
+  background: linear-gradient(100deg, var(--bg) 0%, var(--bg) 33%, rgba(22, 27, 24, 0.78) 49%, rgba(22, 27, 24, 0) 68%);
   pointer-events: none;
 }
 html[data-theme="light"] .hero-backdrop::after {
@@ -854,7 +854,7 @@ html[data-theme="light"] .hero-backdrop::after {
 }
 @media (max-width: 759px) {
   .hero-backdrop::after {
-    background: linear-gradient(180deg, rgba(38, 46, 42, 0.48) 0%, rgba(38, 46, 42, 0.86) 44%, var(--bg) 78%);
+    background: linear-gradient(180deg, rgba(22, 27, 24, 0.48) 0%, rgba(22, 27, 24, 0.86) 44%, var(--bg) 78%);
   }
   html[data-theme="light"] .hero-backdrop::after {
     background: linear-gradient(180deg, rgba(247, 255, 249, 0.56) 0%, rgba(247, 255, 249, 0.90) 44%, var(--bg) 78%);

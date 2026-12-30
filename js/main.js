@@ -200,7 +200,7 @@
   function applyTheme(theme) {
     state.theme = theme === 'dark' ? 'dark' : 'light';
     document.documentElement.setAttribute('data-theme', state.theme);
-    if (metaTheme) metaTheme.setAttribute('content', state.theme === 'light' ? '#F7FFF9' : '#262E2A');
+    if (metaTheme) metaTheme.setAttribute('content', state.theme === 'light' ? '#F7FFF9' : '#161B18');
     syncThemeLabel();
     try { localStorage.setItem('visage_v45_theme', state.theme); } catch (e) {}
   }
