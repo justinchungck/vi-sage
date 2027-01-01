@@ -645,13 +645,8 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. WEB AUDIO SAMPLE (index.html, work.html & services.html)
+     6. WEB AUDIO SAMPLE (Preloader ♪ Sound cue)
      ------------------------------------------------------------------------ */
-  var sonicBtn = document.getElementById('sonic-preview-btn');
-  var sonicLabel = document.getElementById('sonic-preview-label');
-  var soundStaff = document.getElementById('sound-staff');
-  var workWave = document.getElementById('work-wave');
-  var sonicTimer = null;
   var audioCtx = null;
 
   function playSonicMotif() {
@@ -697,24 +692,11 @@
         osc.start(t0); osc.stop(t0 + n.dur + 0.05);
       });
 
-      if (sonicBtn) { sonicBtn.classList.add('is-playing'); sonicBtn.setAttribute('aria-pressed', 'true'); }
-      if (soundStaff) soundStaff.classList.add('is-playing');
-      if (workWave) workWave.classList.add('is-playing');
-      if (sonicLabel) sonicLabel.textContent = t('home.playingMotif');
       triggerSculptPulse(true);
-
-      clearTimeout(sonicTimer);
-      sonicTimer = setTimeout(function () {
-        if (sonicBtn) { sonicBtn.classList.remove('is-playing'); sonicBtn.setAttribute('aria-pressed', 'false'); }
-        if (soundStaff) soundStaff.classList.remove('is-playing');
-        if (workWave) workWave.classList.remove('is-playing');
-        if (sonicLabel) sonicLabel.textContent = t('home.playMotif');
-      }, 2950);
     } catch (e) {
       showToast(t('toast.audioUnavailable'));
     }
   }
-  if (sonicBtn) sonicBtn.addEventListener('click', playSonicMotif);
 
   /* ------------------------------------------------------------------------
      7. WORK CATEGORY FILTERS (work.html)
@@ -738,19 +720,25 @@
   });
 
   /* ------------------------------------------------------------------------
-     8. PRICING TOGGLE, EXPLICIT + DETAILS / - HIDE & HANDOFF (pricing.html)
+     8. PRICING TOGGLE, ULTRA-MINIMAL ACCORDION & HANDOFF (pricing.html)
      ------------------------------------------------------------------------ */
   var ledgerTable = document.getElementById('ledger-table');
+  var ledgerRows = document.querySelectorAll('[data-ledger-row]');
+  var expandAllBtn = document.querySelector('[data-expand-all]');
   var rateButtons = document.querySelectorAll('[data-rate]');
 
   function syncDetailsLabels() {
-    document.querySelectorAll('[data-ledger-row]').forEach(function (row) {
-      var btn = row.querySelector('[data-details-toggle]');
-      if (!btn) return;
+    var allOpen = ledgerRows.length > 0;
+    ledgerRows.forEach(function (row) {
+      var trigger = row.querySelector('[data-ledger-trigger]');
       var isOpen = row.classList.contains('is-open');
-      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      btn.textContent = isOpen ? t('price.hideDetails') : t('price.showDetails');
+      if (trigger) trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (!isOpen) allOpen = false;
     });
+    if (expandAllBtn) {
+      expandAllBtn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+      expandAllBtn.textContent = allOpen ? t('price.collapseAll') : t('price.expandAll');
+    }
   }
 
   function applyRateMode(mode) {
@@ -779,7 +767,7 @@
     btn.addEventListener('click', function () { applyRateMode(btn.getAttribute('data-rate')); });
   });
 
-  document.querySelectorAll('[data-details-toggle]').forEach(function (btn) {
+  document.querySelectorAll('[data-ledger-trigger]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var row = btn.closest('[data-ledger-row]');
       if (!row) return;
@@ -787,6 +775,16 @@
       syncDetailsLabels();
     });
   });
+
+  if (expandAllBtn) {
+    expandAllBtn.addEventListener('click', function () {
+      var shouldClose = expandAllBtn.getAttribute('aria-expanded') === 'true';
+      ledgerRows.forEach(function (row) {
+        row.classList.toggle('is-open', !shouldClose);
+      });
+      syncDetailsLabels();
+    });
+  }
 
   /* ------------------------------------------------------------------------
      SERVICES 3-PART STEPPER (Four Services -> Schools & Arts -> Workflow)
@@ -991,10 +989,6 @@
     applyRateMode(state.rateMode);
     syncDetailsLabels();
     syncThemeLabel();
-
-    if (sonicLabel && sonicBtn) {
-      sonicLabel.textContent = sonicBtn.classList.contains('is-playing') ? t('home.playingMotif') : t('home.playMotif');
-    }
 
     try { localStorage.setItem('visage_v3_lang', state.lang); } catch (e) {}
   }

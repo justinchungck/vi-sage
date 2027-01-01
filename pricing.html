@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=4.8" />
+  <link rel="stylesheet" href="css/styles.css?v=4.9" />
   <script>
     (function () {
       try {
@@ -121,141 +121,165 @@
     <section class="band-section">
       <div class="shell">
         <div class="ledger-table" id="ledger-table" data-rate-mode="founding">
-          <div class="ledger-head" aria-hidden="true">
-            <span data-i18n="price.hPkg">Package &amp; Overview</span>
-            <span class="align-right" data-i18n="price.hFee">Fee</span>
-            <span class="align-right" data-i18n="price.hAction">Actions</span>
+          <div class="ledger-bar">
+            <span class="ledger-hint" data-i18n="price.hint">Click any package to view fee &amp; deliverables</span>
+            <button type="button" class="expand-all-btn" data-expand-all aria-expanded="false" data-i18n="price.expandAll">Expand all</button>
           </div>
 
-          <!-- Starter Pilot (Open by default for immediate clarity) -->
-          <div class="ledger-row is-open" data-ledger-row>
-            <div class="ledger-main-row">
-              <div class="l-main">
-                <h2 class="l-title" data-i18n="price.p1T">Starter Pilot: Website, Leaflet &amp; Brand Refresh</h2>
-                <p class="l-scope" data-i18n="price.p1S">Identity refresh &middot; 5–6 page bilingual static site &middot; leaflet &amp; social templates</p>
-              </div>
-              <div class="l-price mono">
-                <span class="price-current" data-founding="HK$10,000 – $16,000" data-standard="HK$22,000 – $35,000">HK$10,000 – $16,000</span>
-                <span class="price-ref" data-founding-en="Standard HK$22k–$35k" data-founding-zh="標準 HK$22k–$35k" data-standard-en="Pilot HK$10k–$16k" data-standard-zh="試點 HK$10k–$16k">Standard HK$22k–$35k</span>
-              </div>
-              <div class="l-actions">
-                <button type="button" class="l-details-btn" aria-expanded="true" aria-controls="detail-p01" data-details-toggle>− Hide</button>
-                <a href="contact.html?pack=starter&rate=founding" class="l-select" data-select-link="starter" data-i18n="price.enquire">Enquire &rarr;</a>
-              </div>
-            </div>
+          <!-- Starter Pilot -->
+          <div class="ledger-row" data-ledger-row>
+            <h2 class="ledger-heading">
+              <button type="button" class="ledger-trigger" aria-expanded="false" aria-controls="detail-p01" data-ledger-trigger>
+                <span class="l-main">
+                  <span class="l-title" data-i18n="price.p1T">Starter Pilot: Website, Leaflet &amp; Brand Refresh</span>
+                  <span class="l-scope" data-i18n="price.p1S">Identity refresh &middot; 5–6 page bilingual static site &middot; leaflet &amp; social templates</span>
+                </span>
+                <span class="l-plus" aria-hidden="true"></span>
+              </button>
+            </h2>
             <div class="ledger-detail" id="detail-p01">
               <div class="ledger-detail-inner">
-                <ul>
-                  <li data-i18n="price.p1D1">Visual identity refresh (palette, bilingual typography, concise brand guide)</li>
-                  <li data-i18n="price.p1D2">Mobile-first bilingual static website (up to 5–6 pages)</li>
-                  <li data-i18n="price.p1D3">Print-ready leaflet &amp; reusable IG/FB PR templates</li>
-                </ul>
+                <div class="ledger-drawer-grid">
+                  <ul class="ledger-deliverables">
+                    <li data-i18n="price.p1D1">Visual identity refresh (palette, bilingual typography, concise brand guide)</li>
+                    <li data-i18n="price.p1D2">Mobile-first bilingual static website (up to 5–6 pages)</li>
+                    <li data-i18n="price.p1D3">Print-ready leaflet &amp; reusable IG/FB PR templates</li>
+                  </ul>
+                  <div class="ledger-drawer-aside">
+                    <span class="drawer-fee-label" data-i18n="price.feeLabel">Estimated Fee</span>
+                    <div class="l-price mono">
+                      <span class="price-current" data-founding="HK$10,000 – $16,000" data-standard="HK$22,000 – $35,000">HK$10,000 – $16,000</span>
+                      <span class="price-ref" data-founding-en="Standard HK$22k–$35k" data-founding-zh="標準 HK$22k–$35k" data-standard-en="Pilot HK$10k–$16k" data-standard-zh="試點 HK$10k–$16k">Standard HK$22k–$35k</span>
+                    </div>
+                    <a href="contact.html?pack=starter&rate=founding" class="l-select" data-select-link="starter" data-i18n="price.enquire">Enquire &rarr;</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
 
           <!-- Event & Visual Pack -->
           <div class="ledger-row" data-ledger-row>
-            <div class="ledger-main-row">
-              <div class="l-main">
-                <h2 class="l-title" data-i18n="price.p2T">Event Organizing &amp; Full Visual Pack</h2>
-                <p class="l-scope" data-i18n="price.p2S">Concert/event ops &middot; key visual &middot; editorial programme book &middot; signage</p>
-              </div>
-              <div class="l-price mono">
-                <span class="price-current" data-founding="HK$15,000 – $20,000" data-standard="HK$28,000 – $48,000">HK$15,000 – $20,000</span>
-                <span class="price-ref" data-founding-en="Standard HK$28k–$48k" data-founding-zh="標準 HK$28k–$48k" data-standard-en="Pilot HK$15k–$20k" data-standard-zh="試點 HK$15k–$20k">Standard HK$28k–$48k</span>
-              </div>
-              <div class="l-actions">
-                <button type="button" class="l-details-btn" aria-expanded="false" aria-controls="detail-p02" data-details-toggle>+ Details</button>
-                <a href="contact.html?pack=event&rate=founding" class="l-select" data-select-link="event" data-i18n="price.enquire">Enquire &rarr;</a>
-              </div>
-            </div>
+            <h2 class="ledger-heading">
+              <button type="button" class="ledger-trigger" aria-expanded="false" aria-controls="detail-p02" data-ledger-trigger>
+                <span class="l-main">
+                  <span class="l-title" data-i18n="price.p2T">Event Organizing &amp; Full Visual Pack</span>
+                  <span class="l-scope" data-i18n="price.p2S">Concert/event ops &middot; key visual &middot; editorial programme book &middot; signage</span>
+                </span>
+                <span class="l-plus" aria-hidden="true"></span>
+              </button>
+            </h2>
             <div class="ledger-detail" id="detail-p02">
               <div class="ledger-detail-inner">
-                <ul>
-                  <li data-i18n="price.p2D1">End-to-end event / concert coordination (rundown, ticketing &amp; LCSD venue ops)</li>
-                  <li data-i18n="price.p2D2">Key visual &amp; campaign graphics across print and digital</li>
-                  <li data-i18n="price.p2D3">Editorial print programme book, leaflets, stage backdrop &amp; signage</li>
-                </ul>
+                <div class="ledger-drawer-grid">
+                  <ul class="ledger-deliverables">
+                    <li data-i18n="price.p2D1">End-to-end event / concert coordination (rundown, ticketing &amp; LCSD venue ops)</li>
+                    <li data-i18n="price.p2D2">Key visual &amp; campaign graphics across print and digital</li>
+                    <li data-i18n="price.p2D3">Editorial print programme book, leaflets, stage backdrop &amp; signage</li>
+                  </ul>
+                  <div class="ledger-drawer-aside">
+                    <span class="drawer-fee-label" data-i18n="price.feeLabel">Estimated Fee</span>
+                    <div class="l-price mono">
+                      <span class="price-current" data-founding="HK$15,000 – $20,000" data-standard="HK$28,000 – $48,000">HK$15,000 – $20,000</span>
+                      <span class="price-ref" data-founding-en="Standard HK$28k–$48k" data-founding-zh="標準 HK$28k–$48k" data-standard-en="Pilot HK$15k–$20k" data-standard-zh="試點 HK$15k–$20k">Standard HK$28k–$48k</span>
+                    </div>
+                    <a href="contact.html?pack=event&rate=founding" class="l-select" data-select-link="event" data-i18n="price.enquire">Enquire &rarr;</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
 
           <!-- PR & Sonic Pack -->
-          <div class="ledger-row is-featured" data-ledger-row>
-            <div class="ledger-main-row">
-              <div class="l-main">
-                <h2 class="l-title" data-i18n="price.p3T">School PR, Showcase &amp; Sonic Branding Pack</h2>
-                <p class="l-scope" data-i18n="price.p3S">Open Day/Anniversary campaign &middot; original composed music &middot; showcase ops</p>
-              </div>
-              <div class="l-price mono">
-                <span class="price-current" data-founding="HK$16,000 – $22,000" data-standard="HK$25,000 – $45,000">HK$16,000 – $22,000</span>
-                <span class="price-ref" data-founding-en="Standard HK$25k–$45k" data-founding-zh="標準 HK$25k–$45k" data-standard-en="Pilot HK$16k–$22k" data-standard-zh="試點 HK$16k–$22k">Standard HK$25k–$45k</span>
-              </div>
-              <div class="l-actions">
-                <button type="button" class="l-details-btn" aria-expanded="false" aria-controls="detail-p03" data-details-toggle>+ Details</button>
-                <a href="contact.html?pack=sonic&rate=founding" class="l-select" data-select-link="sonic" data-i18n="price.enquire">Enquire &rarr;</a>
-              </div>
-            </div>
+          <div class="ledger-row" data-ledger-row>
+            <h2 class="ledger-heading">
+              <button type="button" class="ledger-trigger" aria-expanded="false" aria-controls="detail-p03" data-ledger-trigger>
+                <span class="l-main">
+                  <span class="l-title" data-i18n="price.p3T">School PR, Showcase &amp; Sonic Branding Pack</span>
+                  <span class="l-scope" data-i18n="price.p3S">Open Day/Anniversary campaign &middot; original composed music &middot; showcase ops</span>
+                </span>
+                <span class="l-plus" aria-hidden="true"></span>
+              </button>
+            </h2>
             <div class="ledger-detail" id="detail-p03">
               <div class="ledger-detail-inner">
-                <ul>
-                  <li data-i18n="price.p3D1">Open Day / Anniversary visual campaign (leaflets, banners, keepsakes)</li>
-                  <li data-i18n="price.p3D2">Original music composed for promo video, website, or showcase intro</li>
-                  <li data-i18n="price.p3D3">Event organizing &amp; bespoke school ensemble support</li>
-                </ul>
+                <div class="ledger-drawer-grid">
+                  <ul class="ledger-deliverables">
+                    <li data-i18n="price.p3D1">Open Day / Anniversary visual campaign (leaflets, banners, keepsakes)</li>
+                    <li data-i18n="price.p3D2">Original music composed for promo video, website, or showcase intro</li>
+                    <li data-i18n="price.p3D3">Event organizing &amp; bespoke school ensemble support</li>
+                  </ul>
+                  <div class="ledger-drawer-aside">
+                    <span class="drawer-fee-label" data-i18n="price.feeLabel">Estimated Fee</span>
+                    <div class="l-price mono">
+                      <span class="price-current" data-founding="HK$16,000 – $22,000" data-standard="HK$25,000 – $45,000">HK$16,000 – $22,000</span>
+                      <span class="price-ref" data-founding-en="Standard HK$25k–$45k" data-founding-zh="標準 HK$25k–$45k" data-standard-en="Pilot HK$16k–$22k" data-standard-zh="試點 HK$16k–$22k">Standard HK$25k–$45k</span>
+                    </div>
+                    <a href="contact.html?pack=sonic&rate=founding" class="l-select" data-select-link="sonic" data-i18n="price.enquire">Enquire &rarr;</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
 
           <!-- Add-On: Sonic Branding -->
           <div class="ledger-row" data-ledger-row>
-            <div class="ledger-main-row">
-              <div class="l-main">
-                <h2 class="l-title" data-i18n="price.a1T">Add-On: Original Sonic Branding / Video Music</h2>
-                <p class="l-scope" data-i18n="price.a1S">60–120s custom composed &amp; produced original audio track</p>
-              </div>
-              <div class="l-price mono">
-                <span class="price-current" data-founding="HK$5,000 – $8,000" data-standard="HK$8,000 – $15,000">HK$5,000 – $8,000</span>
-                <span class="price-ref" data-founding-en="Standard HK$8k–$15k" data-founding-zh="標準 HK$8k–$15k" data-standard-en="Pilot HK$5k–$8k" data-standard-zh="試點 HK$5k–$8k">Standard HK$8k–$15k</span>
-              </div>
-              <div class="l-actions">
-                <button type="button" class="l-details-btn" aria-expanded="false" aria-controls="detail-a01" data-details-toggle>+ Details</button>
-                <a href="contact.html?pack=addon-sonic&rate=founding" class="l-select" data-select-link="addon-sonic" data-i18n="price.enquire">Enquire &rarr;</a>
-              </div>
-            </div>
+            <h2 class="ledger-heading">
+              <button type="button" class="ledger-trigger" aria-expanded="false" aria-controls="detail-a01" data-ledger-trigger>
+                <span class="l-main">
+                  <span class="l-title" data-i18n="price.a1T">Add-On: Original Sonic Branding / Video Music</span>
+                  <span class="l-scope" data-i18n="price.a1S">60–120s custom composed &amp; produced original audio track</span>
+                </span>
+                <span class="l-plus" aria-hidden="true"></span>
+              </button>
+            </h2>
             <div class="ledger-detail" id="detail-a01">
               <div class="ledger-detail-inner">
-                <ul>
-                  <li data-i18n="price.a1D1">Original music written for school/arts promo videos, websites, or concert openings</li>
-                  <li data-i18n="price.a1D2">Mastered stereo deliverables + short 15s sting cutdown included</li>
-                </ul>
+                <div class="ledger-drawer-grid">
+                  <ul class="ledger-deliverables">
+                    <li data-i18n="price.a1D1">Original music written for school/arts promo videos, websites, or concert openings</li>
+                    <li data-i18n="price.a1D2">Mastered stereo deliverables + short 15s sting cutdown included</li>
+                  </ul>
+                  <div class="ledger-drawer-aside">
+                    <span class="drawer-fee-label" data-i18n="price.feeLabel">Estimated Fee</span>
+                    <div class="l-price mono">
+                      <span class="price-current" data-founding="HK$5,000 – $8,000" data-standard="HK$8,000 – $15,000">HK$5,000 – $8,000</span>
+                      <span class="price-ref" data-founding-en="Standard HK$8k–$15k" data-founding-zh="標準 HK$8k–$15k" data-standard-en="Pilot HK$5k–$8k" data-standard-zh="試點 HK$5k–$8k">Standard HK$8k–$15k</span>
+                    </div>
+                    <a href="contact.html?pack=addon-sonic&rate=founding" class="l-select" data-select-link="addon-sonic" data-i18n="price.enquire">Enquire &rarr;</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
 
           <!-- Add-On: Retainer -->
           <div class="ledger-row" data-ledger-row>
-            <div class="ledger-main-row">
-              <div class="l-main">
-                <h2 class="l-title" data-i18n="price.a2T">Add-On: Ongoing PR, Web &amp; Media Retainer</h2>
-                <p class="l-scope" data-i18n="price.a2S">Monthly site updates, hosting care &amp; 2–4 PR visuals/posts</p>
-              </div>
-              <div class="l-price mono">
-                <span class="price-current" data-founding-en="Custom quote" data-founding-zh="按專案報價" data-standard-en="HK$6,000 – $10,000 / mo" data-standard-zh="HK$6,000 – $10,000 / 月">Custom quote</span>
-                <span class="price-ref" data-founding-en="Standard HK$6k–$10k / mo" data-founding-zh="標準 HK$6k–$10k / 月" data-standard-en="Pilot custom quote" data-standard-zh="試點按專案報價">Standard HK$6k–$10k / mo</span>
-              </div>
-              <div class="l-actions">
-                <button type="button" class="l-details-btn" aria-expanded="false" aria-controls="detail-a02" data-details-toggle>+ Details</button>
-                <a href="contact.html?pack=retainer&rate=founding" class="l-select" data-select-link="retainer" data-i18n="price.enquire">Enquire &rarr;</a>
-              </div>
-            </div>
+            <h2 class="ledger-heading">
+              <button type="button" class="ledger-trigger" aria-expanded="false" aria-controls="detail-a02" data-ledger-trigger>
+                <span class="l-main">
+                  <span class="l-title" data-i18n="price.a2T">Add-On: Ongoing PR, Web &amp; Media Retainer</span>
+                  <span class="l-scope" data-i18n="price.a2S">Monthly site updates, hosting care &amp; 2–4 PR visuals/posts</span>
+                </span>
+                <span class="l-plus" aria-hidden="true"></span>
+              </button>
+            </h2>
             <div class="ledger-detail" id="detail-a02">
               <div class="ledger-detail-inner">
-                <ul>
-                  <li data-i18n="price.a2D1">Monthly bilingual website updates and hosting maintenance</li>
-                  <li data-i18n="price.a2D2">2–4 PR visuals, leaflets, or social posts per month</li>
-                </ul>
+                <div class="ledger-drawer-grid">
+                  <ul class="ledger-deliverables">
+                    <li data-i18n="price.a2D1">Monthly bilingual website updates and hosting maintenance</li>
+                    <li data-i18n="price.a2D2">2–4 PR visuals, leaflets, or social posts per month</li>
+                  </ul>
+                  <div class="ledger-drawer-aside">
+                    <span class="drawer-fee-label" data-i18n="price.feeLabel">Estimated Fee</span>
+                    <div class="l-price mono">
+                      <span class="price-current" data-founding-en="Custom quote" data-founding-zh="按專案報價" data-standard-en="HK$6,000 – $10,000 / mo" data-standard-zh="HK$6,000 – $10,000 / 月">Custom quote</span>
+                      <span class="price-ref" data-founding-en="Standard HK$6k–$10k / mo" data-founding-zh="標準 HK$6k–$10k / 月" data-standard-en="Pilot custom quote" data-standard-zh="試點按專案報價">Standard HK$6k–$10k / mo</span>
+                    </div>
+                    <a href="contact.html?pack=retainer&rate=founding" class="l-select" data-select-link="retainer" data-i18n="price.enquire">Enquire &rarr;</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -343,7 +367,7 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="js/i18n.js?v=4.7"></script>
-  <script src="js/main.js?v=4.7"></script>
+  <script src="js/i18n.js?v=4.9"></script>
+  <script src="js/main.js?v=4.9"></script>
 </body>
 </html>
