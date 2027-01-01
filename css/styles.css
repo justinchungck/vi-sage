@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VI-SAGE v4.13 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
+   VI-SAGE v4.14 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
    Default (Dark):     #161B18 dominant · #F7FFF9 secondary · #92B09A CTA
    Toggle (Light):     #F7FFF9 paper    · #2A332E ink       · #92B09A buttons
    WCAG AA+ contrast · 16px base · ≥40px tap targets · Soft gradient transitions
@@ -974,20 +974,6 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
 .inner-lead { font-size: clamp(0.98rem, 1.2vw, 1.08rem); color: var(--ink-muted); max-width: 60ch; }
 
 .band-section { border-bottom: 1px solid var(--rule); padding-block: clamp(2.2rem, 4.2vw, 3.25rem); }
-
-.next-band { border-bottom: 1px solid var(--rule); }
-.next-link {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  grid-template-areas: "label arrow" "title arrow";
-  align-items: center;
-  gap: 0.2rem 1rem;
-  padding-block: clamp(1.75rem, 3.2vw, 2.5rem);
-}
-.next-link .idx { grid-area: label; }
-.next-title { grid-area: title; font-size: clamp(1.5rem, 3vw, 2.35rem); font-weight: 500; letter-spacing: -0.02em; transition: transform 0.3s var(--ease-expo), color 0.2s ease; }
-.next-link .portal-arrow { grid-area: arrow; }
-.next-link:hover .next-title { transform: translateX(6px); color: var(--accent-text); }
 
 /* ==========================================================================
    WORK PAGE (CURATING 2027 BLANK FRAMES)

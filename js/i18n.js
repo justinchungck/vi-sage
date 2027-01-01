@@ -176,9 +176,6 @@ window.VISAGE_I18N = {
     'form.copyBrief': 'Copy Message',
     'form.note': 'Opens directly in WhatsApp or your email app—nothing is stored on a server.',
 
-    'next.label': 'NEXT',
-    'next.contact': 'Contact Us',
-
     'foot.contactH': 'Contact',
     'foot.team': 'Justin Chung & Venesse',
     'foot.copy': 'Copy',
@@ -368,9 +365,6 @@ window.VISAGE_I18N = {
     'form.sendEmail': '經電郵發送',
     'form.copyBrief': '複製訊息',
     'form.note': '直接於 WhatsApp 或電郵程式開啟，資料不會儲存於後台。',
-
-    'next.label': '下一頁',
-    'next.contact': '聯絡我們',
 
     'foot.contactH': '聯絡資訊',
     'foot.team': 'Justin Chung & Venesse',
