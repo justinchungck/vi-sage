@@ -462,9 +462,17 @@
       }
 
       var isWide = sw >= 760;
-      var cx = isWide ? sw * 0.755 + ptrX * 22 : sw * 0.66;
-      var cy = isWide ? sh * 0.405 + ptrY * 16 : sh * 0.25;
-      var fullR = isWide ? Math.min(sw * 0.225, sh * 0.365, 290) : Math.min(sw * 0.43, 190);
+      var headerSafeTop = isWide ? 94 : 84;
+      var safeBottom = isWide ? sh - 58 : sh - 24;
+      var availH = Math.max(220, safeBottom - headerSafeTop);
+      var maxRByH = (availH * 0.5 - 16) / 1.14;
+      var cx = isWide ? sw * 0.745 + ptrX * 20 : sw * 0.62;
+      var fullR = isWide
+        ? Math.max(110, Math.min(sw * 0.215, maxRByH, 275))
+        : Math.max(95, Math.min(sw * 0.36, sh * 0.20, 150));
+      var cy = isWide
+        ? headerSafeTop + availH * 0.51 + ptrY * 12
+        : Math.max(headerSafeTop + fullR * 1.14 + 6, sh * 0.31);
       var baseR = fullR * (0.06 + 0.94 * emerge);
 
       var inkRgb = cssRgb('--sculpt-ink', '247, 255, 249');
