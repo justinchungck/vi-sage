@@ -24,10 +24,6 @@ window.VISAGE_I18N = {
     'home.lead': 'A friendly, reliable studio for Hong Kong schools and arts groups—handling Open Days, bilingual websites, concerts, and original music under one roof.',
     'home.ctaServices': 'Explore Services →',
     'home.ctaPricing': 'See 2027 Pricing →',
-    'home.p1': 'Visual & Print',
-    'home.p2': 'Bilingual Websites',
-    'home.p3': 'Social Media & PR',
-    'home.p4': 'Events & Original Music',
 
     'work.title1': 'Selected',
     'work.title2': 'Work',
@@ -221,10 +217,6 @@ window.VISAGE_I18N = {
     'home.lead': '香港學校及藝術團體的可靠創作夥伴——一站式統籌開放日、雙語網站、音樂會及原創配樂，減輕教職員行政負擔。',
     'home.ctaServices': '了解服務範疇 →',
     'home.ctaPricing': '查看 2027 收費 →',
-    'home.p1': '視覺及印刷',
-    'home.p2': '雙語網站',
-    'home.p3': '社交及公關',
-    'home.p4': '活動及原創音樂',
 
     'work.title1': '精選',
     'work.title2': '案例',

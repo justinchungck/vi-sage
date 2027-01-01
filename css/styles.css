@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VI-SAGE v4.12 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
+   VI-SAGE v4.13 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
    Default (Dark):     #161B18 dominant · #F7FFF9 secondary · #92B09A CTA
    Toggle (Light):     #F7FFF9 paper    · #2A332E ink       · #92B09A buttons
    WCAG AA+ contrast · 16px base · ≥40px tap targets · Soft gradient transitions
@@ -915,30 +915,6 @@ html[data-theme="light"] .hero-backdrop::after {
 .home-lower-left { display: flex; flex-direction: column; gap: 1.25rem; max-width: 600px; }
 .home-lead { font-size: clamp(1rem, 1.3vw, 1.12rem); color: var(--ink-muted); }
 .home-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-
-.home-ruler {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.65rem 1.25rem;
-  font-size: 0.88rem;
-  color: var(--ink-muted);
-}
-@media (min-width: 760px) { .home-ruler { display: flex; flex-wrap: wrap; justify-content: space-between; } }
-.home-ruler a { position: relative; display: inline-flex; align-items: center; gap: 0.45rem; padding-block: 0.25rem; }
-.home-ruler a::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 1px;
-  background: var(--accent);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.28s var(--ease-expo);
-}
-.home-ruler a:hover { color: var(--accent-text); }
-.home-ruler a:hover::after { transform: scaleX(1); }
 
 .hero-reveal {
   opacity: 0;
