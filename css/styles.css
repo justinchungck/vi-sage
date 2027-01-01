@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VI-SAGE v4.11 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
+   VI-SAGE v4.12 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
    Default (Dark):     #161B18 dominant · #F7FFF9 secondary · #92B09A CTA
    Toggle (Light):     #F7FFF9 paper    · #2A332E ink       · #92B09A buttons
    WCAG AA+ contrast · 16px base · ≥40px tap targets · Soft gradient transitions
@@ -1410,7 +1410,6 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
   .sector-col:last-child { padding-left: 2.75rem; }
 }
 .sector-head { margin-bottom: 0.85rem; }
-.sector-kicker { display: block; font-size: 0.86rem; color: var(--accent-text); margin-bottom: 0.3rem; }
 .sector-col h2 { font-size: clamp(1.65rem, 2.4vw, 2.1rem); font-weight: 600; line-height: 1.2; }
 .sector-summary { font-size: clamp(1rem, 1.2vw, 1.08rem); line-height: 1.72; color: var(--ink-muted); margin-bottom: 1.4rem; }
 .sector-rows { border-top: 1px solid var(--rule); }
