@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VI-SAGE v4.7 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
+   VI-SAGE v4.8 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
    Default (Dark):     #161B18 dominant · #F7FFF9 secondary · #92B09A CTA
    Toggle (Light):     #F7FFF9 paper    · #2A332E ink       · #92B09A buttons
    WCAG AA+ contrast · 16px base · ≥40px tap targets · Soft gradient transitions
@@ -1338,9 +1338,9 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
 .l-main { grid-area: main; display: flex; flex-direction: column; gap: 0.25rem; }
 .l-title { font-size: 1.06rem; font-weight: 600; line-height: 1.3; }
 .l-scope { font-size: 0.9rem; color: var(--ink-muted); }
-.l-price { grid-area: price; display: flex; flex-direction: column; gap: 0.1rem; }
-.price-current { font-size: 1rem; font-weight: 500; }
-.price-ref { font-size: 0.78rem; color: var(--ink-faint); }
+.l-price { grid-area: price; display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
+.price-current { font-size: clamp(0.88rem, 3.8vw, 1rem); font-weight: 500; white-space: nowrap; }
+.price-ref { font-size: 0.78rem; color: var(--ink-faint); white-space: nowrap; }
 
 .l-actions {
   grid-area: actions;
@@ -1374,11 +1374,22 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
 .ledger-detail-inner li { font-size: 0.92rem; color: var(--ink-muted); padding-left: 1rem; position: relative; }
 .ledger-detail-inner li::before { content: '—'; position: absolute; left: 0; color: var(--accent); }
 
+@media (min-width: 680px) and (max-width: 959px) {
+  .ledger-main-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "main main"
+      "price actions";
+    gap: 0.75rem 1.25rem;
+  }
+  .l-actions { justify-content: flex-end; flex-wrap: nowrap; }
+}
+
 @media (min-width: 960px) {
   .ledger-head {
     display: grid;
-    grid-template-columns: 1fr 220px 214px;
-    gap: 1rem;
+    grid-template-columns: minmax(0, 1fr) clamp(256px, 22vw, 280px) 216px;
+    gap: 1.25rem;
     padding: 0.8rem 0.5rem;
     border-bottom: 1px solid var(--rule-strong);
     font-size: 0.82rem;
@@ -1386,14 +1397,15 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
     color: var(--ink-faint);
   }
   .ledger-main-row {
-    grid-template-columns: 1fr 220px 214px;
+    grid-template-columns: minmax(0, 1fr) clamp(256px, 22vw, 280px) 216px;
     grid-template-areas: "main price actions";
-    gap: 1rem;
+    gap: 1.25rem;
     padding: 1.35rem 0.5rem;
   }
   .l-price { text-align: right; }
+  .price-current { font-size: clamp(0.92rem, 1.05vw, 1rem); }
   .l-actions { justify-content: flex-end; flex-wrap: nowrap; }
-  .ledger-detail-inner ul { padding: 0 240px 1.25rem 0.5rem; }
+  .ledger-detail-inner ul { padding: 0 clamp(240px, 24vw, 290px) 1.25rem 0.5rem; }
 }
 
 .terms-matrix { display: grid; grid-template-columns: 1fr; gap: 1.5rem 2rem; }
