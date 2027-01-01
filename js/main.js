@@ -861,6 +861,75 @@
   }
 
   /* ------------------------------------------------------------------------
+     SERVICES PART 1: ASYMMETRIC SPOTLIGHT DISCIPLINE RAIL
+     ------------------------------------------------------------------------ */
+  var discTabs = Array.prototype.slice.call(document.querySelectorAll('[data-disc-step]'));
+  var discPanels = Array.prototype.slice.call(document.querySelectorAll('[data-disc-panel]'));
+  var activeDisc = 0;
+
+  function setDiscStep(index) {
+    if (!discTabs.length || !discPanels.length) return;
+    var n = Number(index);
+    if (!isFinite(n)) n = 0;
+    activeDisc = ((n % discPanels.length) + discPanels.length) % discPanels.length;
+    if (activeDisc < 0) activeDisc += discPanels.length;
+
+    discTabs.forEach(function (tab, i) {
+      var active = i === activeDisc;
+      tab.classList.toggle('is-active', active);
+      tab.setAttribute('aria-selected', active ? 'true' : 'false');
+      tab.setAttribute('tabindex', active ? '0' : '-1');
+    });
+
+    discPanels.forEach(function (panel, i) {
+      var active = i === activeDisc;
+      panel.hidden = !active;
+      panel.classList.toggle('is-active', active);
+    });
+  }
+
+  if (discTabs.length && discPanels.length) {
+    discTabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { setDiscStep(i); });
+      tab.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+          e.preventDefault();
+          var next = (i + 1) % discTabs.length;
+          setDiscStep(next);
+          discTabs[next].focus();
+        } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          var prev = (i - 1 + discTabs.length) % discTabs.length;
+          setDiscStep(prev);
+          discTabs[prev].focus();
+        } else if (e.key === 'Home') {
+          e.preventDefault();
+          setDiscStep(0);
+          discTabs[0].focus();
+        } else if (e.key === 'End') {
+          e.preventDefault();
+          var last = discTabs.length - 1;
+          setDiscStep(last);
+          discTabs[last].focus();
+        }
+      });
+    });
+
+    document.querySelectorAll('[data-disc-next]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setDiscStep((activeDisc + 1) % discPanels.length);
+      });
+    });
+
+    var discHash = (window.location.hash || '').toLowerCase();
+    var initialDisc = 0;
+    if (discHash === '#s2') { initialDisc = 1; if (svcTabs.length) setSvcStep(0, false); }
+    else if (discHash === '#s3') { initialDisc = 2; if (svcTabs.length) setSvcStep(0, false); }
+    else if (discHash === '#s4') { initialDisc = 3; if (svcTabs.length) setSvcStep(0, false); }
+    setDiscStep(initialDisc);
+  }
+
+  /* ------------------------------------------------------------------------
      9. CONTACT BRIEF COMPOSER & CLIPBOARD COPY
      ------------------------------------------------------------------------ */
   function copyText(text, msg) {

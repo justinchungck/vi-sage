@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=4.9" />
+  <link rel="stylesheet" href="css/styles.css?v=4.10" />
   <script>
     (function () {
       try {
@@ -124,80 +124,132 @@
     <section class="band-section svc-stage">
       <div class="shell">
         <div class="svc-panel is-active" id="panel-svc-1" role="tabpanel" aria-labelledby="tab-svc-1" data-svc-panel="0">
-          <div class="disc-grid">
-            <article class="disc-col" id="s1">
-              <div class="disc-top">
-                <span class="disc-sub" data-i18n="svc.d1Sub">Design</span>
-                <svg class="disc-sigil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
-                  <rect x="3.5" y="3.5" width="12" height="12" />
-                  <circle cx="14.5" cy="14.5" r="6" />
-                </svg>
-              </div>
-              <h2 data-i18n="svc.d1Title">Visual &amp; Print</h2>
-              <p data-i18n="svc.d1Desc">Clear brand systems and print materials with polished English and Traditional Chinese layouts.</p>
-              <ul class="disc-list">
-                <li data-i18n="svc.d1L1">Colors, fonts &amp; brand guide</li>
-                <li data-i18n="svc.d1L2">Open Day &amp; concert leaflets</li>
-                <li data-i18n="svc.d1L3">Programme books &amp; keepsakes</li>
-                <li data-i18n="svc.d1L4">Stage backdrops &amp; signage</li>
-              </ul>
-            </article>
+          <div class="disc-stage">
+            <div class="disc-rail" role="tablist" aria-label="Service disciplines">
+              <button type="button" class="disc-rail-btn is-active" id="disc-tab-0" role="tab" aria-selected="true" aria-controls="s1" data-disc-step="0">
+                <span class="disc-rail-meta">
+                  <span class="disc-rail-sub" data-i18n="svc.d1Sub">Design</span>
+                  <span class="disc-rail-title" data-i18n="svc.d1Title">Visual &amp; Print</span>
+                </span>
+                <span class="disc-rail-arrow" aria-hidden="true">&rarr;</span>
+              </button>
 
-            <article class="disc-col" id="s2">
-              <div class="disc-top">
-                <span class="disc-sub" data-i18n="svc.d2Sub">Web</span>
-                <svg class="disc-sigil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
-                  <rect x="3" y="4.5" width="18" height="15" rx="1" />
-                  <line x1="3" y1="9" x2="21" y2="9" />
-                  <line x1="12" y1="9" x2="12" y2="19.5" />
-                </svg>
-              </div>
-              <h2 data-i18n="svc.d2Title">Bilingual Websites</h2>
-              <p data-i18n="svc.d2Desc">Fast, mobile-friendly EN/繁 websites replacing broken themes, PDF walls, and outdated templates.</p>
-              <ul class="disc-list">
-                <li data-i18n="svc.d2L1">English &amp; Traditional Chinese</li>
-                <li data-i18n="svc.d2L2">Easy Google Sheets updates</li>
-                <li data-i18n="svc.d2L3">Mobile &amp; accessibility checks</li>
-                <li data-i18n="svc.d2L4">Hosting &amp; ongoing care</li>
-              </ul>
-            </article>
+              <button type="button" class="disc-rail-btn" id="disc-tab-1" role="tab" aria-selected="false" aria-controls="s2" tabindex="-1" data-disc-step="1">
+                <span class="disc-rail-meta">
+                  <span class="disc-rail-sub" data-i18n="svc.d2Sub">Web</span>
+                  <span class="disc-rail-title" data-i18n="svc.d2Title">Bilingual Websites</span>
+                </span>
+                <span class="disc-rail-arrow" aria-hidden="true">&rarr;</span>
+              </button>
 
-            <article class="disc-col" id="s3">
-              <div class="disc-top">
-                <span class="disc-sub" data-i18n="svc.d3Sub">Outreach</span>
-                <svg class="disc-sigil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
-                  <polygon points="12,3 21,12 12,21 3,12" />
-                  <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" />
-                </svg>
-              </div>
-              <h2 data-i18n="svc.d3Title">Social Media &amp; PR</h2>
-              <p data-i18n="svc.d3Desc">Reusable IG/FB visual kits and friendly bilingual copy for admissions, concerts, and updates.</p>
-              <ul class="disc-list">
-                <li data-i18n="svc.d3L1">Cohesive IG &amp; FB look</li>
-                <li data-i18n="svc.d3L2">Reusable post templates</li>
-                <li data-i18n="svc.d3L3">Bilingual captions &amp; schedule</li>
-                <li data-i18n="svc.d3L4">Open Day &amp; season launches</li>
-              </ul>
-            </article>
+              <button type="button" class="disc-rail-btn" id="disc-tab-2" role="tab" aria-selected="false" aria-controls="s3" tabindex="-1" data-disc-step="2">
+                <span class="disc-rail-meta">
+                  <span class="disc-rail-sub" data-i18n="svc.d3Sub">Outreach</span>
+                  <span class="disc-rail-title" data-i18n="svc.d3Title">Social Media &amp; PR</span>
+                </span>
+                <span class="disc-rail-arrow" aria-hidden="true">&rarr;</span>
+              </button>
 
-            <article class="disc-col" id="s4">
-              <div class="disc-top">
-                <span class="disc-sub" data-i18n="svc.d4Sub">Live &amp; Audio</span>
-                <svg class="disc-sigil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
-                  <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
-                  <circle cx="12" cy="12" r="5.5" />
-                  <circle cx="12" cy="12" r="9.2" stroke-opacity="0.55" />
-                </svg>
-              </div>
-              <h2 data-i18n="svc.d4Title">Events &amp; Original Music</h2>
-              <p data-i18n="svc.d4Desc">Smooth concert and Open Day coordination paired with original music for videos, sites, and openings.</p>
-              <ul class="disc-list">
-                <li data-i18n="svc.d4L1">LCSD venue &amp; tech schedules</li>
-                <li data-i18n="svc.d4L2">Ticketing &amp; front-of-house ops</li>
-                <li data-i18n="svc.d4L3">Original 60–120s brand music</li>
-                <li data-i18n="svc.d4L4">Showcase intros &amp; arrangements</li>
-              </ul>
-            </article>
+              <button type="button" class="disc-rail-btn" id="disc-tab-3" role="tab" aria-selected="false" aria-controls="s4" tabindex="-1" data-disc-step="3">
+                <span class="disc-rail-meta">
+                  <span class="disc-rail-sub" data-i18n="svc.d4Sub">Live &amp; Audio</span>
+                  <span class="disc-rail-title" data-i18n="svc.d4Title">Events &amp; Original Music</span>
+                </span>
+                <span class="disc-rail-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+
+            <div class="disc-detail-stage">
+              <article class="disc-detail is-active" id="s1" role="tabpanel" aria-labelledby="disc-tab-0" data-disc-panel="0">
+                <div class="disc-detail-top">
+                  <span class="disc-detail-sub" data-i18n="svc.d1Sub">Design</span>
+                  <svg class="disc-sigil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                    <rect x="3.5" y="3.5" width="12" height="12" />
+                    <circle cx="14.5" cy="14.5" r="6" />
+                  </svg>
+                </div>
+                <h2 class="disc-detail-title" data-i18n="svc.d1Title">Visual &amp; Print</h2>
+                <p class="disc-detail-desc" data-i18n="svc.d1Desc">Clear brand systems and print materials with polished English and Traditional Chinese layouts.</p>
+                <ul class="disc-deliverables">
+                  <li data-i18n="svc.d1L1">Colors, fonts &amp; brand guide</li>
+                  <li data-i18n="svc.d1L2">Open Day &amp; concert leaflets</li>
+                  <li data-i18n="svc.d1L3">Programme books &amp; keepsakes</li>
+                  <li data-i18n="svc.d1L4">Stage backdrops &amp; signage</li>
+                </ul>
+                <div class="disc-detail-foot">
+                  <button type="button" class="disc-next-btn" data-disc-next data-i18n="svc.nextDisc">Next service &rarr;</button>
+                  <a href="pricing.html" class="disc-rate-link" data-nav data-i18n="svc.seeRates">See 2027 pricing &rarr;</a>
+                </div>
+              </article>
+
+              <article class="disc-detail" id="s2" role="tabpanel" aria-labelledby="disc-tab-1" data-disc-panel="1" hidden>
+                <div class="disc-detail-top">
+                  <span class="disc-detail-sub" data-i18n="svc.d2Sub">Web</span>
+                  <svg class="disc-sigil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                    <rect x="3" y="4.5" width="18" height="15" rx="1" />
+                    <line x1="3" y1="9" x2="21" y2="9" />
+                    <line x1="12" y1="9" x2="12" y2="19.5" />
+                  </svg>
+                </div>
+                <h2 class="disc-detail-title" data-i18n="svc.d2Title">Bilingual Websites</h2>
+                <p class="disc-detail-desc" data-i18n="svc.d2Desc">Fast, mobile-friendly EN/繁 websites replacing broken themes, PDF walls, and outdated templates.</p>
+                <ul class="disc-deliverables">
+                  <li data-i18n="svc.d2L1">English &amp; Traditional Chinese</li>
+                  <li data-i18n="svc.d2L2">Easy Google Sheets updates</li>
+                  <li data-i18n="svc.d2L3">Mobile &amp; accessibility checks</li>
+                  <li data-i18n="svc.d2L4">Hosting &amp; ongoing care</li>
+                </ul>
+                <div class="disc-detail-foot">
+                  <button type="button" class="disc-next-btn" data-disc-next data-i18n="svc.nextDisc">Next service &rarr;</button>
+                  <a href="pricing.html" class="disc-rate-link" data-nav data-i18n="svc.seeRates">See 2027 pricing &rarr;</a>
+                </div>
+              </article>
+
+              <article class="disc-detail" id="s3" role="tabpanel" aria-labelledby="disc-tab-2" data-disc-panel="2" hidden>
+                <div class="disc-detail-top">
+                  <span class="disc-detail-sub" data-i18n="svc.d3Sub">Outreach</span>
+                  <svg class="disc-sigil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                    <polygon points="12,3 21,12 12,21 3,12" />
+                    <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" />
+                  </svg>
+                </div>
+                <h2 class="disc-detail-title" data-i18n="svc.d3Title">Social Media &amp; PR</h2>
+                <p class="disc-detail-desc" data-i18n="svc.d3Desc">Reusable IG/FB visual kits and friendly bilingual copy for admissions, concerts, and updates.</p>
+                <ul class="disc-deliverables">
+                  <li data-i18n="svc.d3L1">Cohesive IG &amp; FB look</li>
+                  <li data-i18n="svc.d3L2">Reusable post templates</li>
+                  <li data-i18n="svc.d3L3">Bilingual captions &amp; schedule</li>
+                  <li data-i18n="svc.d3L4">Open Day &amp; season launches</li>
+                </ul>
+                <div class="disc-detail-foot">
+                  <button type="button" class="disc-next-btn" data-disc-next data-i18n="svc.nextDisc">Next service &rarr;</button>
+                  <a href="pricing.html" class="disc-rate-link" data-nav data-i18n="svc.seeRates">See 2027 pricing &rarr;</a>
+                </div>
+              </article>
+
+              <article class="disc-detail" id="s4" role="tabpanel" aria-labelledby="disc-tab-3" data-disc-panel="3" hidden>
+                <div class="disc-detail-top">
+                  <span class="disc-detail-sub" data-i18n="svc.d4Sub">Live &amp; Audio</span>
+                  <svg class="disc-sigil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                    <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+                    <circle cx="12" cy="12" r="5.5" />
+                    <circle cx="12" cy="12" r="9.2" stroke-opacity="0.55" />
+                  </svg>
+                </div>
+                <h2 class="disc-detail-title" data-i18n="svc.d4Title">Events &amp; Original Music</h2>
+                <p class="disc-detail-desc" data-i18n="svc.d4Desc">Smooth concert and Open Day coordination paired with original music for videos, sites, and openings.</p>
+                <ul class="disc-deliverables">
+                  <li data-i18n="svc.d4L1">LCSD venue &amp; tech schedules</li>
+                  <li data-i18n="svc.d4L2">Ticketing &amp; front-of-house ops</li>
+                  <li data-i18n="svc.d4L3">Original 60–120s brand music</li>
+                  <li data-i18n="svc.d4L4">Showcase intros &amp; arrangements</li>
+                </ul>
+                <div class="disc-detail-foot">
+                  <button type="button" class="disc-next-btn" data-disc-next data-i18n="svc.nextDisc">Next service &rarr;</button>
+                  <a href="pricing.html" class="disc-rate-link" data-nav data-i18n="svc.seeRates">See 2027 pricing &rarr;</a>
+                </div>
+              </article>
+            </div>
           </div>
 
           <div class="svc-pager svc-pager--end">
@@ -321,7 +373,7 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="js/i18n.js?v=4.9"></script>
-  <script src="js/main.js?v=4.9"></script>
+  <script src="js/i18n.js?v=4.10"></script>
+  <script src="js/main.js?v=4.10"></script>
 </body>
 </html>
