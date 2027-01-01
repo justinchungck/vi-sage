@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VI-SAGE v4.10 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
+   VI-SAGE v4.11 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
    Default (Dark):     #161B18 dominant · #F7FFF9 secondary · #92B09A CTA
    Toggle (Light):     #F7FFF9 paper    · #2A332E ink       · #92B09A buttons
    WCAG AA+ contrast · 16px base · ≥40px tap targets · Soft gradient transitions
@@ -1417,28 +1417,53 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
 .s-row { display: block; padding: 1rem 0 1rem 1.15rem; border-bottom: 1px solid var(--rule); font-size: clamp(0.96rem, 1.1vw, 1.03rem); line-height: 1.62; color: var(--ink); position: relative; }
 .s-row::before { content: '—'; position: absolute; left: 0; color: var(--accent); }
 
-.process-strip { display: grid; grid-template-columns: 1fr; gap: 2rem; }
-@media (min-width: 720px) {
-  .process-strip {
-    grid-template-columns: repeat(2, 1fr);
-    gap: clamp(2rem, 3.5vw, 3rem) clamp(2.25rem, 4.5vw, 4rem);
-  }
+.process-strip {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-left: clamp(1.75rem, 3.5vw, 2.75rem);
 }
-.p-step { position: relative; display: flex; flex-direction: column; gap: 0.65rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+.process-strip::before {
+  content: '';
+  position: absolute;
+  left: 4.5px;
+  top: 1.95rem;
+  bottom: 1.95rem;
+  width: 1px;
+  background: var(--rule-strong);
+}
+.p-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55rem;
+  padding: clamp(1.35rem, 2.4vw, 1.85rem) 0;
+  border-bottom: 1px solid var(--rule);
+}
+.p-step:first-child { padding-top: 1.25rem; }
+.p-step:last-child { border-bottom: none; padding-bottom: 1.25rem; }
 .step-node {
   position: absolute;
-  top: -4.5px;
-  left: 0;
-  width: 8px;
-  height: 8px;
+  left: calc(-1 * clamp(1.75rem, 3.5vw, 2.75rem));
+  top: 1.85rem;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   background: var(--bg);
-  border: 1.5px solid var(--accent);
+  border: 1.75px solid var(--accent);
   transition: background-color 0.2s ease, transform 0.25s var(--ease-expo);
 }
+.p-step:first-child .step-node { top: 1.75rem; }
 .p-step:hover .step-node { background: var(--accent); transform: scale(1.25); }
-.p-step h3 { font-size: clamp(1.28rem, 1.8vw, 1.52rem); font-weight: 600; line-height: 1.25; }
-.p-step p { font-size: clamp(0.98rem, 1.15vw, 1.06rem); line-height: 1.72; color: var(--ink-muted); }
+.p-step h3 { font-size: clamp(1.24rem, 1.7vw, 1.48rem); font-weight: 600; line-height: 1.25; color: var(--ink); }
+.p-step p { font-size: clamp(0.98rem, 1.15vw, 1.06rem); line-height: 1.72; color: var(--ink-muted); max-width: 60ch; }
+@media (min-width: 760px) {
+  .p-step {
+    grid-template-columns: minmax(210px, 0.34fr) minmax(0, 0.66fr);
+    gap: 2rem;
+    align-items: baseline;
+  }
+}
 
 /* ==========================================================================
    PRICING PAGE (ULTRA-MINIMAL UNIFORM FULL-ROW ACCORDION)
@@ -1656,7 +1681,6 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
 .desk-row { display: flex; flex-direction: column; gap: 0.45rem; padding: 1.1rem 0; border-bottom: 1px solid var(--rule); }
 .desk-big-link { font-size: 1.05rem; font-weight: 500; }
 .desk-big-link:hover { color: var(--accent-text); }
-.desk-note { font-size: 0.92rem; color: var(--ink-muted); }
 .chip-group { display: inline-flex; gap: 0.45rem; }
 
 .f-people { display: flex; flex-direction: column; gap: 0.65rem; }

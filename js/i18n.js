@@ -20,7 +20,7 @@ window.VISAGE_I18N = {
     'nav.backHome': '← Back to Home',
 
     'home.title1': 'Visual, Web,',
-    'home.title2': 'Event & Sound.',
+    'home.title2': 'Event & Sound',
     'home.lead': 'A friendly, reliable studio for Hong Kong schools and arts groups—handling Open Days, bilingual websites, concerts, and original music under one roof.',
     'home.ctaServices': 'Explore Services →',
     'home.ctaPricing': 'See 2027 Pricing →',
@@ -30,7 +30,7 @@ window.VISAGE_I18N = {
     'home.p4': 'Events & Original Music',
 
     'work.title1': 'Selected',
-    'work.title2': 'Work.',
+    'work.title2': 'Work',
     'work.lead': 'Our 2027 Founding Partner projects are currently in production. Finished visual, web, event, and sound case studies will be published here after public launch.',
     'work.s1Title': 'Visual & Print',
     'work.s2Title': 'Bilingual Web',
@@ -39,8 +39,8 @@ window.VISAGE_I18N = {
     'work.reqSamples': 'Request Private Samples via WhatsApp →',
     'work.seePricing': 'See 2027 Pricing →',
 
-    'svc.title1': 'Four services.',
-    'svc.title2': 'One team.',
+    'svc.title1': 'Four services,',
+    'svc.title2': 'One team',
     'svc.lead': 'Each service works on its own or together under one contact—saving time for Hong Kong teachers, school committees, and arts managers.',
     'svc.tab1': 'Four Services',
     'svc.tab2': 'Schools & Arts',
@@ -105,7 +105,7 @@ window.VISAGE_I18N = {
     'svc.p4D': 'Publish live, share print masters & reusable templates, and support ongoing updates if needed.',
 
     'price.title1': '2027',
-    'price.title2': 'Pricing.',
+    'price.title2': 'Pricing',
     'price.note': 'Founding Partner pilot rates are available for a limited number of Q1–Q2 2027 case-study partners.',
     'price.mFounding': 'Founding Partner',
     'price.mStandard': 'Standard Rates',
@@ -149,7 +149,7 @@ window.VISAGE_I18N = {
     'price.t4V': 'Founding Partner rates include permission for VI-SAGE to feature final visuals and audio after public launch.',
 
     'con.title1': 'Contact',
-    'con.title2': 'Us.',
+    'con.title2': 'Us',
     'con.lead': 'Reach out anytime about Open Days, school websites, concerts, or original music—we’re happy to talk through dates and budget with zero pressure.',
     'con.teamLabel': 'Directors',
     'con.p1Name': 'Justin Chung',
@@ -159,8 +159,6 @@ window.VISAGE_I18N = {
     'con.emailLabel': 'Email',
     'con.waLabel': 'Phone & WhatsApp',
     'con.call': 'Call',
-    'con.baseLabel': 'Location',
-    'con.baseVal': 'Hong Kong (HKT, UTC+8) · On-site campus & LCSD venues',
 
     'form.nameLabel': 'Your Name',
     'form.namePlaceholder': 'e.g. Ms. Chan',
@@ -221,7 +219,7 @@ window.VISAGE_I18N = {
     'nav.backHome': '← 返回首頁',
 
     'home.title1': '視覺、網站、',
-    'home.title2': '活動與聲音。',
+    'home.title2': '活動與聲音',
     'home.lead': '香港學校及藝術團體的可靠創作夥伴——一站式統籌開放日、雙語網站、音樂會及原創配樂，減輕教職員行政負擔。',
     'home.ctaServices': '了解服務範疇 →',
     'home.ctaPricing': '查看 2027 收費 →',
@@ -231,7 +229,7 @@ window.VISAGE_I18N = {
     'home.p4': '活動及原創音樂',
 
     'work.title1': '精選',
-    'work.title2': '案例。',
+    'work.title2': '案例',
     'work.lead': '我們的 2027 創始夥伴專案現正製作中，完成及公開發布後將於此處陸續展示視覺、網站、活動及原創聲音案例。',
     'work.s1Title': '視覺及印刷',
     'work.s2Title': '雙語網站',
@@ -241,7 +239,7 @@ window.VISAGE_I18N = {
     'work.seePricing': '查看 2027 收費 →',
 
     'svc.title1': '四大服務，',
-    'svc.title2': '同一團隊。',
+    'svc.title2': '同一團隊',
     'svc.lead': '每項服務均可獨立委託，或由單一窗口統籌，減省香港老師、籌委及藝團行政負擔。',
     'svc.tab1': '四大服務',
     'svc.tab2': '合作團體',
@@ -306,7 +304,7 @@ window.VISAGE_I18N = {
     'svc.p4D': '網站上線、交付印刷原檔與可複用範本，亦可按需要續接支援。',
 
     'price.title1': '2027',
-    'price.title2': '收費方案。',
+    'price.title2': '收費方案',
     'price.note': '創始夥伴優惠僅限 2027 年第一至第二季少量案例合作夥伴享有。',
     'price.mFounding': '創始夥伴優惠',
     'price.mStandard': '標準收費',
@@ -350,7 +348,7 @@ window.VISAGE_I18N = {
     'price.t4V': '創始夥伴優惠包含允許 VI-SAGE 呈工作室於專案公開發布後展示最終視覺及音訊作品。',
 
     'con.title1': '聯絡',
-    'con.title2': '我們。',
+    'con.title2': '我們',
     'con.lead': '歡迎隨時查詢開放日、學校網站、音樂會或原創配樂合作，我們很樂意先行了解您的日程與預算。',
     'con.teamLabel': '主理人',
     'con.p1Name': '鍾敬逸（Justin Chung）',
@@ -360,8 +358,6 @@ window.VISAGE_I18N = {
     'con.emailLabel': '電郵',
     'con.waLabel': '電話及 WhatsApp',
     'con.call': '致電',
-    'con.baseLabel': '服務地區',
-    'con.baseVal': '香港（HKT, UTC+8）· 校園及康文署場地協作',
 
     'form.nameLabel': '聯絡人姓名',
     'form.namePlaceholder': '例如：陳老師',
