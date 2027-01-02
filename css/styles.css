@@ -1,5 +1,5 @@
 /* ==========================================================================
-   VI-SAGE v4.15 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
+   VI-SAGE v4.16 — Accessible 60-30-10 Obsidian-Sage Monograph Stylesheet
    Default (Dark):     #161B18 dominant · #F7FFF9 secondary · #92B09A CTA
    Toggle (Light):     #F7FFF9 paper    · #2A332E ink       · #92B09A buttons
    WCAG AA+ contrast · 16px base · ≥40px tap targets · Soft gradient transitions
@@ -184,14 +184,15 @@ body.is-locked {
 /* Traditional Chinese optical calibration */
 html[lang="zh-HK"] body {
   font-family: var(--font-cjk-sans), var(--font-sans);
-  letter-spacing: 0.02em;
+  letter-spacing: 0.025em;
   line-height: 1.75;
+  text-autospace: normal;
 }
 
 html[lang="zh-HK"] .home-title-sans,
 html[lang="zh-HK"] .home-title-serif {
   font-style: normal;
-  letter-spacing: 0.025em;
+  letter-spacing: 0.055em;
   line-height: 1.22;
 }
 
@@ -199,7 +200,39 @@ html[lang="zh-HK"] .home-title { font-size: clamp(2.4rem, 6.2vw, 5.4rem); }
 html[lang="zh-HK"] .inner-title { font-size: clamp(2rem, 4.4vw, 3.6rem); line-height: 1.25; }
 html[lang="zh-HK"] .home-title-serif { font-family: var(--font-cjk-serif), var(--font-serif); font-weight: 400; }
 
-button, input, select, textarea { font: inherit; color: inherit; background: none; border: none; border-radius: 0; }
+/* Breathable tracking on bold & semibold headings/titles (EN + HK Traditional Chinese) */
+strong, b,
+.l-title,
+.disc-rail-title,
+.sector-col h2,
+.p-step h3,
+.empty-label,
+.f-person strong {
+  letter-spacing: 0.015em;
+}
+
+html[lang="zh-HK"] strong,
+html[lang="zh-HK"] b,
+html[lang="zh-HK"] h1,
+html[lang="zh-HK"] h2,
+html[lang="zh-HK"] h3,
+html[lang="zh-HK"] .l-title,
+html[lang="zh-HK"] .disc-rail-title,
+html[lang="zh-HK"] .disc-detail-title,
+html[lang="zh-HK"] .sector-col h2,
+html[lang="zh-HK"] .p-step h3,
+html[lang="zh-HK"] .empty-label,
+html[lang="zh-HK"] .f-person strong,
+html[lang="zh-HK"] .f-team {
+  letter-spacing: 0.06em;
+}
+
+html[lang="zh-HK"] .term-k,
+html[lang="zh-HK"] .f-heading {
+  letter-spacing: 0.08em;
+}
+
+button, input, select, textarea { font: inherit; letter-spacing: inherit; color: inherit; background: none; border: none; border-radius: 0; }
 button { cursor: pointer; }
 a { color: inherit; text-decoration: none; }
 ul { list-style: none; }
@@ -1270,7 +1303,7 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
   font-size: clamp(1.7rem, 3vw, 2.45rem);
   font-weight: 600;
   line-height: 1.18;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.005em;
   color: var(--ink);
 }
 
@@ -1490,8 +1523,8 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
   outline-offset: -2px;
 }
 
-.l-main { display: flex; flex-direction: column; gap: 0.28rem; min-width: 0; }
-.l-title { font-size: clamp(1.04rem, 1.4vw, 1.16rem); font-weight: 600; line-height: 1.3; color: var(--ink); }
+.l-main { display: flex; flex-direction: column; gap: 0.38rem; min-width: 0; }
+.l-title { font-size: clamp(1.04rem, 1.4vw, 1.16rem); font-weight: 600; line-height: 1.38; color: var(--ink); }
 .l-scope { font-size: 0.9rem; color: var(--ink-muted); line-height: 1.45; }
 
 .l-plus {
@@ -1622,7 +1655,7 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
 .terms-matrix { display: grid; grid-template-columns: 1fr; gap: 1.5rem 2rem; }
 @media (min-width: 640px) { .terms-matrix { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 960px) { .terms-matrix { grid-template-columns: repeat(4, 1fr); } }
-.term-k { display: block; font-size: 0.86rem; font-weight: 600; color: var(--accent-text); margin-bottom: 0.35rem; }
+.term-k { display: block; font-size: 0.86rem; font-weight: 600; letter-spacing: 0.04em; color: var(--accent-text); margin-bottom: 0.35rem; }
 .term-cell p { font-size: 0.9rem; color: var(--ink-muted); }
 
 /* ==========================================================================
@@ -1712,7 +1745,7 @@ body.intro-complete .hero-reveal { opacity: 1; transform: translateY(0); }
 }
 
 .f-col { display: flex; flex-direction: column; gap: 0.6rem; }
-.f-heading { font-size: 0.82rem; font-weight: 600; color: var(--ink-faint); letter-spacing: 0.04em; text-transform: uppercase; }
+.f-heading { font-size: 0.82rem; font-weight: 600; color: var(--ink-faint); letter-spacing: 0.06em; text-transform: uppercase; }
 .f-team { font-size: 0.94rem; font-weight: 500; }
 
 .f-line { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; font-size: 0.94rem; }
